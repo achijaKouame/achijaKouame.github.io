@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Achija Kouame – Data Analyst | Operations &amp; BI. Portfolio bilingue FR/EN.">
-<title>Achija Kouame</title>
+<meta name="description" content="Achija Kouame KOUASSI – Data Analyst | Operations &amp; BI. Portfolio bilingue FR/EN.">
+<title>Achija Kouame KOUASSI</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"%3E%3Cdefs%3E%3ClinearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="64" y2="52"%3E%3Cstop offset="0" stop-color="#22B8FF"/%3E%3Cstop offset=".5" stop-color="#4B6BFF"/%3E%3Cstop offset="1" stop-color="#8B5CF6"/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width="64" height="64" rx="14" fill="#050B1F"/%3E%3Cg transform="translate(2 11.5) scale(.94)" fill="none" stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round"%3E%3Cpath d="M4 37 13.5 4 23 37M8 25h11" stroke-width="5.5"/%3E%3Cpath d="M26 19l3.2 16 3.8-11 3.8 11 3.2-16" stroke-width="4"/%3E%3Cpath d="M45 4v33M60 4 46.5 21.5M50 17l11 20" stroke-width="5.5"/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -48,8 +49,8 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:51;background:var(--night)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:14px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
-.logo-mark{width:44px;height:36px}
-.logo b{display:block;font-size:16px;font-weight:800;letter-spacing:-.01em}
+.logo-mark{flex:none;width:72px;height:32px;display:block}
+.logo b{display:block;font-size:16px;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
 .logo span{display:block;font-size:12.5px;color:var(--on-night-muted)}
 .menu{display:flex;gap:4px;align-items:center}
 .menu a{color:#C9D4F5;text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px}
@@ -59,8 +60,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .lang{display:inline-flex;background:#ffffff12;border:1px solid #ffffff1f;border-radius:999px;padding:3px}
 .lang button{border:0;background:transparent;color:#B9C6EE;font:700 12px/1 var(--f);padding:8px 12px;border-radius:999px;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--grad);color:#fff}
-@media (max-width:1020px){.menu{display:none}}
-@media (max-width:520px){.right .btn{display:none}.logo span{display:none}}
+@media (max-width:1180px){.menu{display:none}}
+@media (max-width:520px){.right .btn{display:none}.logo div span{display:none}.logo b{font-size:14px}.logo-mark{width:58px;height:26px}}
 
 /* ---------- HERO ---------- */
 .night{background:var(--night);color:var(--on-night)}
@@ -334,6 +335,8 @@ html{scroll-behavior:smooth}
 <!-- shared icons -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
+    <linearGradient id="g-logo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="41"><stop offset="0" stop-color="#22B8FF"/><stop offset=".5" stop-color="#4B6BFF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="gl" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="144" y2="60"><stop offset="0" stop-color="#22B8FF"/><stop offset=".5" stop-color="#4B6BFF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><clipPath id="glc"><rect x="0" y="10" width="144" height="50"/></clipPath>
     <linearGradient id="g-main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22B8FF"/><stop offset=".5" stop-color="#4B6BFF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
     <linearGradient id="g-glow" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1E40FF"/><stop offset="1" stop-color="#5EE1FF"/></linearGradient>
     <linearGradient id="g-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#29C5F6" stop-opacity=".45"/><stop offset="1" stop-color="#29C5F6" stop-opacity="0"/></linearGradient>
@@ -365,8 +368,8 @@ html{scroll-behavior:smooth}
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#top">
-      <svg class="logo-mark" viewBox="0 0 56 44" aria-hidden="true"><path d="M2 42 18 2h7l16 40h-8l-4-10H14l-4 10H2Zm14.5-17h9.8L21.4 12l-4.9 13Z" fill="url(#g-main)"/><path d="M36 2h7v17l13-17h8.5L49 21l16 21h-9L43 24.6V42h-7V2Z" fill="url(#g-main)" opacity=".92" transform="translate(-9 0)"/></svg>
-      <div><b>Achija Kouame</b><span>Data Analyst</span></div>
+      <svg class="logo-mark" viewBox="0 0 144 64" aria-hidden="true"><g clip-path="url(#glc)"><path fill="url(#gl)" fill-rule="evenodd" d="M10 10H30L40 60H31L27.6 43H12.4L9 60H0Z M15.5 20H24.5V31H15.5Z"/><path fill="none" stroke="url(#gl)" stroke-width="9" stroke-linejoin="miter" stroke-miterlimit="10" d="M43.9 0 56.5 60 72 24 87.5 60 100.1 0"/><rect x="107" y="10" width="9" height="50" fill="url(#gl)"/><path fill="none" stroke="url(#gl)" stroke-width="9" d="M111 40 140 3M113 31 146 67"/></g></svg>
+      <div><b>Achija Kouame KOUASSI</b><span>Data Analyst</span></div>
     </a>
     <nav class="menu" aria-label="Sections">
       <a href="#top" class="on"><span class="fr">Accueil</span><span class="en">Home</span></a>
@@ -394,7 +397,7 @@ html{scroll-behavior:smooth}
     <div>
       <span class="badge"><i><svg><use href="#i-chart" style="color:#fff"/></svg></i>Data Analyst <span class="dot"></span> Operations &amp; BI</span>
       <h1><span class="fr">Transformer la donnée terrain en <span class="grad-text">économies réelles</span></span><span class="en">Turning field data into <span class="grad-text">real savings</span></span></h1>
-      <p class="lead"><span class="fr">Je suis <b>Achija Kouame</b>, Data Analyst. Sur des centaines de sites télécom en Afrique de l'Ouest, j'ai bâti de zéro le suivi du carburant et ramené les pertes de <b>88 000 L à 14 000 L par mois</b>.</span><span class="en">I'm <b>Achija Kouame</b>, a Data Analyst. Across hundreds of telecom tower sites in West Africa, I built fuel monitoring from scratch and cut losses from <b>88,000 L to 14,000 L a month</b>.</span></p>
+      <p class="lead"><span class="fr">Je suis <b>Achija Kouame KOUASSI</b>, Data Analyst. Sur des centaines de sites télécom en Afrique de l'Ouest, j'ai bâti de zéro le suivi du carburant et ramené les pertes de <b>88 000 L à 14 000 L par mois</b>.</span><span class="en">I'm <b>Achija Kouame KOUASSI</b>, a Data Analyst. Across hundreds of telecom tower sites in West Africa, I built fuel monitoring from scratch and cut losses from <b>88,000 L to 14,000 L a month</b>.</span></p>
       <div class="cta">
         <a class="btn primary" href="#projects"><span class="fr">Voir mes projets</span><span class="en">Explore my projects</span><svg><use href="#i-arrow"/></svg></a>
         <a class="btn outline" href="#contact"><svg><use href="#i-mail"/></svg><span class="fr">Me contacter</span><span class="en">Get in touch</span></a>
@@ -899,7 +902,7 @@ alertes = df[(df[<span class="s">"score"</span>] &gt; 3.5) &amp; (df[<span class
 
 <footer>
   <div class="wrap">
-    <a class="logo" href="#top"><svg class="logo-mark" viewBox="0 0 56 44" aria-hidden="true"><path d="M2 42 18 2h7l16 40h-8l-4-10H14l-4 10H2Zm14.5-17h9.8L21.4 12l-4.9 13Z" fill="url(#g-main)"/><path d="M36 2h7v17l13-17h8.5L49 21l16 21h-9L43 24.6V42h-7V2Z" fill="url(#g-main)" opacity=".92" transform="translate(-9 0)"/></svg><div><b>Achija Kouame</b><span>Data Analyst</span></div></a>
+    <a class="logo" href="#top"><svg class="logo-mark" viewBox="0 0 144 64" aria-hidden="true"><g clip-path="url(#glc)"><path fill="url(#gl)" fill-rule="evenodd" d="M10 10H30L40 60H31L27.6 43H12.4L9 60H0Z M15.5 20H24.5V31H15.5Z"/><path fill="none" stroke="url(#gl)" stroke-width="9" stroke-linejoin="miter" stroke-miterlimit="10" d="M43.9 0 56.5 60 72 24 87.5 60 100.1 0"/><rect x="107" y="10" width="9" height="50" fill="url(#gl)"/><path fill="none" stroke="url(#gl)" stroke-width="9" d="M111 40 140 3M113 31 146 67"/></g></svg><div><b>Achija Kouame KOUASSI</b><span>Data Analyst</span></div></a>
     <div class="soc">
       <a href="https://www.linkedin.com/in/achija-kouassi-k-86a5a0172/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
       <a href="https://github.com/achijaKouame" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-git"/></svg></a>
