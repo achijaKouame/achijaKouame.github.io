@@ -1,900 +1,633 @@
 <!doctype html>
-<html lang="fr" data-lang="en">
+<html lang="fr" data-lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Achija Kouassi KOUAME – Data Analyst opérationnel | Reporting, KPI, Excel, Power BI, SQL. Portfolio bilingue FR/EN.">
-<title>Achija Kouassi KOUAME</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22f%22 gradientUnits=%22userSpaceOnUse%22 x1=%220%22 y1=%2210%22 x2=%22144%22 y2=%2260%22%3E%3Cstop offset=%220%22 stop-color=%22#22B8FF%22/%3E%3Cstop offset=%22.5%22 stop-color=%22#4B6BFF%22/%3E%3Cstop offset=%221%22 stop-color=%22#8B5CF6%22/%3E%3C/linearGradient%3E%3CclipPath id=%22fc%22%3E%3Crect x=%220%22 y=%2210%22 width=%22144%22 height=%2250%22/%3E%3C/clipPath%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22#050B1F%22/%3E%3Cg transform=%22translate(3.9 18.4) scale(.39)%22%3E%3Cg clip-path=%22url(#fc)%22%3E%3Cpath fill=%22url(#f)%22 fill-rule=%22evenodd%22 d=%22M10 10H30L40 60H31L27.6 43H12.4L9 60H0Z M15.5 20H24.5V31H15.5Z%22/%3E%3Cpath fill=%22none%22 stroke=%22url(#f)%22 stroke-width=%229%22 stroke-linejoin=%22miter%22 stroke-miterlimit=%2210%22 d=%22M43.9 0 56.5 60 72 24 87.5 60 100.1 0%22/%3E%3Crect x=%22107%22 y=%2210%22 width=%229%22 height=%2250%22 fill=%22url(#f)%22/%3E%3Cpath fill=%22none%22 stroke=%22url(#f)%22 stroke-width=%229%22 d=%22M111 40 140 3M113 31 146 67%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
-<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEwklEQVR4AexVbUxbZRR+7i2lH3d8tJS2FGhLinEMAacxIqJuxjnnjJBMo1niVDT+WYwm/nNKMvWXxoQsy9S5uAw12Ra/MBOyZT9cTGYyP1ZQBloiE6iUQQtCaWlHez3nLb1AdH9Uyp/d3HPue8577nmec97TWxmrLm9xntm9n+R0nuKZ0Cse9f8QziVyUm7AW7wSUiOgM1fsyDOn+yVJaie5XwLsKwP/y5pziZyUmzEYK5tPEMhTKrfLkq6bglzZjbV6MgZjZUkQAbcFqnR0rQCvlVeCfASosMp6E54kVmXI8UWYLr1J3iNDRmOOsZfhCFuGKq0fAcKWIcGzTCnHK8KWcwz5N7jrBFZ1QFdsh213O+yPt8PxaDtKtz+vtcy3+zCqdx3U7GstGre8hzvuOgBFcaG56W1UV7WKUGvRDdi19UO03HkIpvzlr/EqAqaaRhTf1wbrvW0ouacNzh0vQdYbRQJJlWCreQh6s1XYrOy+nSj1bOOlEBOBlldso7mWkZ9fhGpvK0qt9TAZbWjd0olKeyMuDB5GPDkj4lmtImDw1kFKJjD4nBcjB5+AlAbMFfUch1iwDyB7Q9lmYbOqvKkNnk3P8FKI1dYAWQIi4V5hS1CJDPBA8yEoROLcj29gPOwXe1m1ioDRUydAxKZKLxOguZx85Jgf80NSgQJHxi6w18NivxVWRyMKrTUUATABid6LTPmFzcmdtlvgsm1G4PdTuBg4JvwrFcdottFdB53OAO+LJ1DW8oogY3ZlAKPBi+COFDhuFvHuOqqcCFLBqKppEz4LtVummsPhn0gDTNhuqUVk5hec/e5l/NMlZ516ZxV0BkWAKr7bYXRshEwVK2UZAqlEFInIZRQSAYPigMPXgvnwIGIzQ3BXPwKjyY4SWz3+nB5AKrUA6j44OZMoLboR5dSJLNbKJ8cI28jnTxXNfX8Kk90dmDzdgXhwAKYSH3T5RIyi5oJ+6A3F8DXtE+RG+j/AyOAxUWnDba9CrzMjMpU5f24BH0dw4jySyVm00vS7SjLdo1TarREwUPu5xVPdB3ClpwOhMx2Y6fsKPHiKs1a8EA31gWOcvodxNTaNYOAkxoY+RerqHCrcO0XF4aUBBM2CRCxmZofwxbmnaSXhseYjKC2sFrmySiNg8tYLsMT4r9k9xMcviUoVJ+2RNzreKwgwieDAx+QBUosxjAROgKefK47Q+fOGREqic+BnKNKHrvN7YdIXYM/dnbAolbSbuTUCRk8DEsO9Ge+SjhMB7sAGZ2YOopP9giSf6+hA51IU8NtgJxhcTSUQmb4k/On0Ihbik9T+OWEPh75B9w/7sCHfgmeJhEQ94Q2NQGDvRgy/2cI+TZKzIVx43YvAly8IX3pxAV+/48XZ971IxK8IH6v56ChOfuTD8eOb2BQyTa0/2tWEb3/uEDYr//An2P9ZDd7q2Uq9oQknp0aA1utyXyfA35qJdek9gdIUTMj0e818uMmR81tV/UQA60gAfnlRTb5LrVj+g0ZuLsZkbBkLoctqOpX5O8sNtkBR1fRTjC1+hqn42OdpNfWgqqp/iN01VIyRJqxUbLSLYQQBXqRiYz2LMblWVdXXSM5Qi5Y/dRzwL4Vf41wiJ+VmDMZiP8tfAAAA///6jDfeAAAABklEQVQDAO0kqD4KjDf9AAAAAElFTkSuQmCC">
-<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achija Kouassi KOUAME · Data Analyst opérationnel</title>
+<meta name="description" content="Achija Kouassi KOUAME, Data Analyst opérationnel à Conakry. Je transforme la donnée terrain en économies mesurables : reporting, KPI, Excel, Power BI, SQL.">
+<meta property="og:title" content="Achija Kouassi KOUAME · Data Analyst opérationnel">
+<meta property="og:description" content="Je transforme la donnée terrain en économies mesurables.">
+<meta property="og:image" content="https://achijakouame.github.io/assets/achija-kouame-carre.jpg">
+<meta name="theme-color" content="#F3EFE6">
+<link rel="icon" type="image/svg+xml" href="assets/logo-ak.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <style>
-/* Layout: deep-navy "control room" bands (hero, dashboard, footer) alternating with airy light sections; blue→violet gradient as the single signature. Deliberately single-theme. */
 :root{
-  color-scheme:light;
-  --night:#050B1F; --night-2:#0A1436; --night-3:#12204D; --night-line:#22336B;
-  --blue:#2563EB; --cyan:#29C5F6; --violet:#7B5CFF;
-  --grad:linear-gradient(95deg,#22B8FF 0%,#4B6BFF 50%,#8B5CF6 100%);
-  --paper:#F3F6FD; --card:#FFFFFF; --ink:#0B1533; --muted:#5A6785; --line:#E1E7F4; --soft:#EAF0FF;
-  --on-night:#EAF0FF; --on-night-muted:#9AA9D6;
-  --ok:#22C55E; --warn:#F59E0B; --alert:#F43F5E;
-  --f:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --paper:#F3EFE6; --paper-2:#EBE5D8; --card:#F8F5EE;
+  --ink:#14213D; --ink-2:#36405A; --muted:#6C685E;
+  --rule:#D3CAB8; --rule-strong:#14213D;
+  --amber:#D9822B; --amber-ink:#A85A14; --amber-soft:#F1DCC2;
+  --ok:#3F7D58; --warn:#B7791F; --alert:#B23A2E;
+  --serif:"Newsreader", Georgia, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --wrap:1160px; --gut:clamp(16px,4vw,40px);
 }
 *{box-sizing:border-box}
-[hidden]{display:none!important}
-body{background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--f);-webkit-font-smoothing:antialiased}
-[data-lang="fr"] .en,[data-lang="en"] .fr{display:none!important}
-h1,h2,h3,h4{margin:0;line-height:1.1;text-wrap:balance;font-weight:800;letter-spacing:-.02em}
-p{margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);font-feature-settings:"tnum" 0}
+img{max-width:100%;display:block}
 a{color:inherit}
-a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:8px}
-.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.num{font-variant-numeric:tabular-nums}
-.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--blue)}
-.kicker::after{content:"";width:36px;height:2px;background:var(--grad);border-radius:2px}
-.night .kicker{color:var(--cyan)}
-.btn{display:inline-flex;align-items:center;gap:10px;font:700 15px/1 var(--f);padding:15px 24px;border-radius:999px;text-decoration:none;cursor:pointer;border:0;transition:transform .2s, box-shadow .2s}
-.btn svg{width:18px;height:18px}
-.btn.primary{background:var(--grad);color:#fff;box-shadow:0 10px 30px -8px #4B6BFFaa}
-.btn.primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px -8px #6B5CFFcc}
-.btn.outline{border:1.5px solid #ffffffcc;color:#fff;background:#ffffff0d}
-.btn.outline:hover{background:#ffffff1f}
-.btn.sm{padding:11px 18px;font-size:14px}
+::selection{background:var(--amber-soft)}
+html[data-lang="fr"] .en, html[data-lang="en"] .fr{display:none !important}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.mono{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;text-transform:uppercase}
+.num{font-feature-settings:"tnum" 1,"lnum" 1}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
 
-/* ---------- NAV ---------- */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:#050B1Fe6;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #ffffff10}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:51;background:var(--night)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:14px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
-.logo-mark{flex:none;width:72px;height:32px;display:block}
-.logo b{display:block;font-size:16px;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
-.logo span{display:block;font-size:12.5px;color:var(--on-night-muted)}
-.menu{display:flex;gap:4px;align-items:center}
-.menu a{color:#C9D4F5;text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px}
-.menu a:hover{color:#fff;background:#ffffff12}
-.menu a.on{background:var(--blue);color:#fff}
-.right{display:flex;gap:10px;align-items:center}
-.lang{display:inline-flex;background:#ffffff12;border:1px solid #ffffff1f;border-radius:999px;padding:3px}
-.lang button{border:0;background:transparent;color:#B9C6EE;font:700 12px/1 var(--f);padding:8px 12px;border-radius:999px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--grad);color:#fff}
-@media (max-width:1180px){.menu{display:none}}
-@media (max-width:520px){.right .btn{display:none}.logo div span{display:none}.logo b{font-size:14px}.logo-mark{width:58px;height:26px}}
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{font:500 18px/1.1 var(--serif);letter-spacing:.005em}
+.brand small{display:block;font:500 10.5px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.nav{margin-left:auto;display:flex;gap:22px}
+.nav a{font:500 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--ink-2);padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover{border-color:var(--ink)}
+.lang{display:flex;border:1px solid var(--ink);flex:none}
+.lang button{all:unset;cursor:pointer;font:500 11.5px/1 var(--mono);letter-spacing:.06em;padding:7px 9px;color:var(--ink)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 
-/* ---------- HERO ---------- */
-.night{background:var(--night);color:var(--on-night)}
-.hero{position:relative;overflow:hidden;background:
-  radial-gradient(900px 500px at 78% 30%,#1D3FAF55,transparent 60%),
-  radial-gradient(700px 400px at 10% 0%,#3B1D8F44,transparent 60%),
-  linear-gradient(180deg,#050B1F 0%,#081438 100%)}
-.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff14 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000 30%,transparent 90%);-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent 90%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.02fr 1fr;gap:30px;align-items:center;padding-block:56px 120px}
-.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#CFE3FF;border:1px solid #2E5BFF66;background:#1A3A9A33;padding:7px 14px 7px 8px;border-radius:999px}
-.badge i{width:20px;height:20px;border-radius:50%;background:var(--grad);display:grid;place-items:center}
-.badge i svg{width:12px;height:12px}
-.badge .dot{width:4px;height:4px;border-radius:50%;background:#7FA6FF}
-.hero h1{font-size:clamp(40px,6.2vw,72px);margin-top:22px;color:#fff}
-.hero .lead{margin-top:22px;font-size:18px;color:#C3CEEE;max-width:540px}
-.hero .lead b{color:#fff}
-.hero .cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
-.hero .chips{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
-.hero .chips span{font-size:12.5px;font-weight:600;color:#B9C6EE;background:#ffffff0d;border:1px solid #ffffff1a;padding:7px 12px;border-radius:999px}
-.hero .chips span.live{color:#86EFAC;border-color:#22C55E55}
-.hero .chips span.live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#22C55E;margin-right:7px;box-shadow:0 0 10px #22C55E}
-.hero-art{position:relative;min-width:0}
-.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 60px #1E40FF44)}
-.float{animation:float 6s ease-in-out infinite}
-.float.d2{animation-delay:-2s}.float.d3{animation-delay:-4s}
-@keyframes float{50%{transform:translateY(-8px)}}
-.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px;display:block}
-@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-block:44px 100px}.hero-art{max-width:560px}}
+/* ---------- hero ---------- */
+.hero{padding:clamp(40px,7vw,88px) 0 0}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.file-tag{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--muted);margin-bottom:28px}
+.file-tag > span::before{content:"";display:inline-block;width:7px;height:7px;background:var(--amber);margin-right:8px;vertical-align:1px}
+.file-tag > span+span::before{background:none;border:1px solid var(--muted);width:5px;height:5px}
+h1{font:400 clamp(40px,6.2vw,76px)/1.02 var(--serif);letter-spacing:-.015em;margin:0 0 28px}
+h1 em{font-style:italic;background:linear-gradient(transparent 68%,var(--amber-soft) 68%,var(--amber-soft) 92%,transparent 92%)}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--ink-2);max-width:36em;margin:0 0 32px}
+.lead b{color:var(--ink);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);text-decoration:none;font:500 13px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:15px 20px;border:1px solid var(--ink)}
+.btn:hover{background:var(--amber-ink);border-color:var(--amber-ink)}
+.link{font:500 13px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:4px}
+.link:hover{color:var(--amber-ink);border-color:var(--amber-ink)}
+.arrow{font-family:var(--sans)}
 
-/* ---------- ABOUT ---------- */
-.about{padding-block:40px 70px}
-.about .grid{display:grid;grid-template-columns:1fr .78fr 1.15fr;gap:32px;align-items:start}
-.about h2{font-size:clamp(30px,3.4vw,40px);margin-top:12px}
-.about .txt{margin-top:16px;color:var(--muted);font-size:16px}
-.quote{margin-top:22px;display:flex;gap:12px;align-items:center;background:var(--soft);border:1px solid #D5E0FF;border-radius:14px;padding:14px 18px;font-weight:600;font-size:14.5px}
-.quote svg{flex:none;width:22px;height:22px;color:var(--blue)}
-.stats{background:linear-gradient(180deg,#EEF3FF,#E6EDFF);border:1px solid #D7E1FF;border-radius:20px;padding:26px;display:grid;gap:22px}
-.stat{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:center}
-.ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--grad);box-shadow:0 8px 20px -8px #4B6BFF}
-.ic svg{width:24px;height:24px;color:#fff}
-.stat b{display:block;font-size:26px;font-weight:800;line-height:1}
-.stat span{font-size:13.5px;color:var(--muted)}
-.skills-grid{margin-top:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.sk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 8px 12px;display:grid;justify-items:center;gap:10px;box-shadow:0 6px 18px -12px #1B2B6B55;transition:transform .2s}
-.sk:hover{transform:translateY(-3px)}
-.sk .lg{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font:800 15px/1 var(--f);color:#fff}
-.sk span{font-size:13px;font-weight:700;text-align:center;line-height:1.2}
-@media (max-width:1020px){.about .grid{grid-template-columns:1fr 1fr}.about .skills-col{grid-column:1/-1}}
-@media (max-width:640px){.about .grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(3,1fr)}}
+.portrait{margin:0;justify-self:end;width:100%;max-width:360px}
+.portrait .frame{position:relative;border:1px solid var(--ink);padding:10px;background:var(--card)}
+.portrait img{aspect-ratio:4/5;object-fit:cover;width:100%;height:auto;filter:saturate(.92) contrast(1.02)}
+.portrait figcaption{display:flex;justify-content:space-between;gap:12px;color:var(--muted);padding-top:10px}
+.idcard{margin-top:18px;border-top:1px solid var(--ink)}
+.idcard div{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.idcard dt{color:var(--muted);margin:0}
+.idcard dd{margin:0}
 
-/* ---------- PROJECTS ---------- */
-.projects{padding-block:70px;background:linear-gradient(180deg,#F8FAFF,#EEF3FD)}
-.projects .grid{display:grid;grid-template-columns:.8fr 3.2fr;gap:28px;align-items:start}
-.projects h2{font-size:clamp(28px,3vw,36px);margin-top:14px}
-.projects .intro p{color:var(--muted);margin-top:14px;font-size:15.5px}
-.projects .intro .btn{margin-top:22px}
-.pcards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.pc{background:var(--night-2);color:#fff;border-radius:16px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;text-decoration:none;box-shadow:0 18px 40px -20px #0A1436;transition:transform .25s, box-shadow .25s;border:1px solid #1E2E66}
-.pc:hover{transform:translateY(-6px);box-shadow:0 28px 50px -20px #1E3A9A}
-.pc .art{position:relative;aspect-ratio:16/10;max-width:100%}
-.pc .art svg{width:100%;height:100%;display:block}
-.pc .tag{position:absolute;left:12px;bottom:10px;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;color:#fff}
-.pc .bd{padding:14px 16px 16px;display:grid;gap:6px;align-content:start}
-.pc h3{font-size:16px;letter-spacing:-.01em}
-.pc p{font-size:13px;color:#B6C3EA;line-height:1.5}
-.pc .more{margin-top:6px;font-size:13px;font-weight:700;color:#5EA8FF;display:inline-flex;gap:6px;align-items:center}
-@media (max-width:1100px){.projects .grid{grid-template-columns:1fr}.pcards{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:520px){.pcards{grid-template-columns:1fr}}
+/* ---------- ledger strip ---------- */
+.ledger{margin-top:clamp(48px,7vw,88px);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);display:grid;grid-template-columns:repeat(4,1fr)}
+.ledger div{padding:22px 22px 20px;border-left:1px solid var(--rule)}
+.ledger div:first-child{border-left:0;padding-left:0}
+.ledger b{display:block;font:400 clamp(34px,4vw,48px)/1 var(--serif);letter-spacing:-.01em;margin-bottom:10px}
+.ledger b small{font-size:.5em;color:var(--muted);margin-left:2px}
+.ledger span{font-size:14.5px;color:var(--ink-2);line-height:1.45;display:block}
+.ledger .hl b{color:var(--amber-ink)}
 
-/* ---------- CASE DETAILS ---------- */
-.cases{padding-block:70px}
-.cases .head{max-width:720px;margin-bottom:34px}
-.cases .head h2{font-size:clamp(28px,3vw,38px);margin-top:12px}
-.cases .head p{color:var(--muted);margin-top:12px}
-.case{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;display:grid;gap:22px;box-shadow:0 20px 50px -34px #1B2B6B;margin-bottom:22px;scroll-margin-top:90px}
-.case-top{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:start}
-.case-top h3{font-size:24px}
-.case-top .sub{color:var(--muted);font-size:14px;margin-top:6px}
-.pills{display:flex;flex-wrap:wrap;gap:6px}
-.pills > span{font-size:12px;font-weight:700;color:var(--blue);background:var(--soft);padding:6px 10px;border-radius:999px}
-.pmr{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.pmr div{background:var(--paper);border-radius:14px;padding:16px;display:grid;gap:8px;align-content:start}
-.pmr .k{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.pmr div:nth-child(1) .k{color:#E11D48}.pmr div:nth-child(2) .k{color:var(--blue)}.pmr div:nth-child(3) .k{color:#16A34A}
-.pmr p{font-size:14.5px;color:#2A3657}
-@media (max-width:860px){.pmr{grid-template-columns:1fr}.case{padding:20px}}
-.formula{font:500 13.5px/1.6 var(--mono);background:var(--night-2);color:#D6E2FF;border-radius:12px;padding:14px 16px;overflow-x:auto}
-.formula b{color:#7FD4FF;font-weight:500}
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.ba-card{border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:12px;background:linear-gradient(180deg,#fff,#F7F9FF)}
-.ba-card .t{display:flex;justify-content:space-between;align-items:baseline}
-.ba-card .t span{font-weight:700;font-size:14px}
-.ba-card .t b{font-size:26px;font-weight:800}
-.ba-row{display:grid;grid-template-columns:54px 1fr 70px;gap:10px;align-items:center;font-size:13px;color:var(--muted)}
-.ba-row .tr{height:14px;background:var(--soft);border-radius:999px;overflow:hidden}
-.ba-row .tr i{display:block;height:100%;border-radius:999px;background:#B8C4E6}
-.ba-row .tr i.a{background:var(--grad)}
-.ba-row b{text-align:right;color:var(--ink);font-weight:700}
-@media (max-width:640px){.ba{grid-template-columns:1fr}}
-.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
-.flow div{position:relative;background:var(--paper);border-radius:14px;padding:16px;display:grid;gap:6px;align-content:start}
-.flow div::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
-.flow h4{font-size:15px}
-.flow p{font-size:13px;color:var(--muted);line-height:1.5}
-@media (max-width:980px){.flow{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:480px){.flow{grid-template-columns:1fr}}
-.pbi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.pbi div{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;background:var(--paper);border-radius:14px;padding:14px}
-.pbi .ic{width:40px;height:40px;border-radius:11px}
-.pbi .ic svg{width:20px;height:20px}
-.pbi b{display:block;font-size:14.5px}
-.pbi span{font-size:13px;color:var(--muted)}
-@media (max-width:900px){.pbi{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.pbi{grid-template-columns:1fr}}
-.note{font-size:14px;color:var(--muted)}
+/* ---------- sections ---------- */
+section.block{padding:clamp(64px,9vw,120px) 0 0}
+.sh{display:grid;grid-template-columns:80px 1fr;gap:0 24px;align-items:baseline;border-top:1px solid var(--ink);padding-top:16px;margin-bottom:clamp(28px,4vw,48px)}
+.sh .n{font:500 13px/1 var(--mono);color:var(--amber-ink);letter-spacing:.06em}
+.sh h2{font:400 clamp(30px,3.6vw,44px)/1.1 var(--serif);letter-spacing:-.01em;margin:0}
+.sh p{grid-column:2;margin:14px 0 0;color:var(--ink-2);max-width:44em}
+.indent{padding-left:104px}
 
-/* ---------- DASHBOARD BAND ---------- */
-.dash{position:relative;overflow:hidden;padding-block:80px;background:
-  radial-gradient(700px 400px at 90% 10%,#2B3FD055,transparent 60%),
-  radial-gradient(600px 400px at 0% 100%,#6D28D933,transparent 60%),
-  linear-gradient(180deg,#071030,#050B1F)}
-.dash::after{content:"";position:absolute;right:-60px;top:40px;width:220px;height:220px;background:repeating-linear-gradient(135deg,#29C5F655 0 6px,transparent 6px 22px);transform:skewX(-10deg);opacity:.5;pointer-events:none}
-.dash .grid{position:relative;display:grid;grid-template-columns:.85fr 2.15fr;gap:34px;align-items:start}
-.dash h2{font-size:clamp(28px,3vw,38px);margin-top:14px;color:#fff}
-.dash .intro p{color:var(--on-night-muted);margin-top:14px}
-.dash .intro .tagdemo{margin-top:18px;display:inline-block;font-size:12px;font-weight:700;color:#FCD34D;background:#F59E0B1f;border:1px solid #F59E0B55;padding:6px 12px;border-radius:999px}
-.panel{background:linear-gradient(180deg,#0E1B47cc,#0A1436cc);border:1px solid #2A3E86;border-radius:20px;padding:22px;display:grid;gap:18px;box-shadow:0 30px 80px -30px #000,inset 0 1px 0 #ffffff14;min-width:0}
-.panel-top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
-.panel-top h3{font-size:17px;color:#fff;display:flex;align-items:center;gap:10px}
-.panel-top h3 svg{width:22px;height:22px;color:var(--cyan)}
-.filters{display:flex;gap:10px;flex-wrap:wrap}
-.filters select{font:600 13.5px var(--f);padding:9px 12px;border-radius:10px;border:1px solid #2F448F;background:#0A1436;color:#E2EAFF;color-scheme:dark}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.kpi{background:#0B1640;border:1px solid #23367A;border-radius:14px;padding:14px;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:center}
-.kpi .ki{width:38px;height:38px;border-radius:10px;display:grid;place-items:center}
-.kpi .ki svg{width:20px;height:20px}
-.kpi b{display:block;font-size:22px;font-weight:800;color:#fff;line-height:1.1;font-variant-numeric:tabular-nums}
-.kpi span{font-size:11.5px;color:var(--on-night-muted)}
-@media (max-width:760px){.kpis{grid-template-columns:1fr 1fr}}
-.chart{position:relative;min-width:0}
-.chart svg{width:100%;height:auto;display:block}
-.chart text{fill:#8FA0D4;font:500 11px var(--mono)}
-.tip{position:absolute;pointer-events:none;background:#fff;color:var(--ink);font:600 12px/1.4 var(--f);padding:7px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-125%);box-shadow:0 10px 24px -8px #000}
-.tbl{overflow-x:auto;border:1px solid #23367A;border-radius:14px}
-.tbl table{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
-.tbl th,.tbl td{padding:10px 12px;text-align:right;white-space:nowrap;border-bottom:1px solid #1C2C66;font-variant-numeric:tabular-nums}
-.tbl th:nth-child(-n+2),.tbl td:nth-child(-n+2){text-align:left}
-.tbl th{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8FA0D4;background:#0B1640}
-.tbl td{color:#DCE5FF}
-.tbl tr:last-child td{border-bottom:0}
-.tbl .mono{font-family:var(--mono)}
-.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
-.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
-.pill.alert{color:#FB7185;background:#F43F5E1f}.pill.warn{color:#FCD34D;background:#F59E0B1f}.pill.ok{color:#86EFAC;background:#22C55E1a}
-.dash .rule{font-size:12.5px;color:var(--on-night-muted)}
-@media (max-width:980px){.dash .grid{grid-template-columns:1fr}}
-.code-grid{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.code{background:#040919;border:1px solid #23367A;border-radius:16px;overflow:hidden;min-width:0}
-.code header{display:flex;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid #1C2C66;font:600 12px/1 var(--f);color:#8FA0D4}
-.code header i{display:inline-flex;gap:6px}
-.code header i b{width:10px;height:10px;border-radius:50%;background:#F43F5E}.code header i b+b{background:#F59E0B}.code header i b+b+b{background:#22C55E}
-.code pre{margin:0;padding:16px;overflow-x:auto;font:400 12.5px/1.65 var(--mono);color:#D6E2FF}
-.code .c{color:#6C7DAF}.code .k{color:#7FD4FF}.code .s{color:#FBBF77}
-@media (max-width:900px){.code-grid{grid-template-columns:1fr}}
+/* profil */
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.about p{margin:0 0 18px}
+.about p.big{font:400 clamp(22px,2.3vw,27px)/1.4 var(--serif);color:var(--ink)}
+.quote{border-left:3px solid var(--amber);padding:6px 0 6px 20px;font:italic 400 22px/1.4 var(--serif);margin:8px 0 0}
+.facts{border-top:1px solid var(--ink)}
+.facts li{list-style:none;display:grid;grid-template-columns:1fr auto;gap:16px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:15.5px}
+.facts{padding:0;margin:0}
+.facts li span:last-child{font-family:var(--mono);font-size:13px;color:var(--ink-2);text-align:right}
 
-/* ---------- EXPERIENCE / EDUCATION / CONTACT ---------- */
-.journey{padding-block:70px}
-.journey .grid{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:start}
-.journey h2{font-size:clamp(26px,2.8vw,34px);margin-top:12px}
-.tl{margin-top:26px;position:relative;display:grid;gap:26px;padding-left:28px}
-.tl::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--blue),#C7D3F5)}
-.tl-i{position:relative;display:grid;gap:6px}
-.tl-i::before{content:"";position:absolute;left:-28px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #DCE6FF}
-.tl-i .when{font-size:13px;color:var(--muted);font-weight:600}
-.tl-i h3{font-size:18px}
-.tl-i h3 span.org{font-weight:600;color:var(--muted)}
-.promo{justify-self:start;font-size:12px;font-weight:700;color:#7C3AED;background:#F1EAFF;padding:4px 10px;border-radius:999px}
-.tl-i ul{margin:4px 0 0;padding-left:18px;display:grid;gap:5px;font-size:14.5px;color:#2A3657}
-.edu{margin-top:22px;display:grid;gap:12px}
-.edu div{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.edu .ic{width:40px;height:40px;border-radius:11px}
-.edu .ic svg{width:20px;height:20px}
-.edu b{display:block;font-size:14.5px}
-.edu span{font-size:13px;color:var(--muted)}
-.langs{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
-.langs span{font-size:13px;font-weight:600;background:var(--soft);color:var(--ink);padding:7px 12px;border-radius:999px}
-@media (max-width:900px){.journey .grid{grid-template-columns:1fr}}
+/* case study */
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.case h3{font:400 clamp(24px,2.6vw,32px)/1.2 var(--serif);margin:0 0 8px}
+.meta{color:var(--muted);margin-bottom:24px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.pmr{margin:0}
+.pmr div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--rule)}
+.pmr dt{font:500 12px/1.7 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--amber-ink)}
+.pmr dd{margin:0}
+.formula{margin-top:22px;background:var(--paper-2);border-left:3px solid var(--ink);padding:14px 16px;font:400 13.5px/1.6 var(--mono);color:var(--ink);overflow-x:auto}
+.formula small{display:block;color:var(--muted);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:6px}
 
-.contact-wrap{padding-block:10px 80px}
-.contact{position:relative;overflow:hidden;border-radius:26px;padding:40px;display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;background:
-  radial-gradient(500px 300px at 100% 0%,#4B6BFF55,transparent 60%),linear-gradient(135deg,#0A1436,#050B1F);color:#fff;box-shadow:0 30px 70px -30px #0A1436}
-.contact h2{font-size:clamp(28px,3.4vw,40px);display:flex;align-items:center;gap:14px}
-.contact h2 svg{width:40px;height:40px;flex:none}
-.contact p{color:var(--on-night-muted);margin-top:14px;max-width:46ch}
-.contact .plane{position:absolute;right:26px;bottom:20px;width:120px;opacity:.9;pointer-events:none}
-.links{display:grid;gap:10px;position:relative;z-index:1}
-.lk{display:flex;align-items:center;gap:14px;background:#ffffff0d;border:1px solid #ffffff1f;border-radius:14px;padding:12px 14px;min-width:0}
-.lk .ic{width:40px;height:40px;border-radius:11px;flex:none}
-.lk .ic svg{width:20px;height:20px}
-.lk .t{display:grid;min-width:0;flex:1}
-.lk .t span{font-size:11.5px;color:var(--on-night-muted);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
-.lk .t b{font-weight:600;overflow-wrap:anywhere}
-.lk button,.lk a.go{font:700 13px var(--f);border:0;background:#fff;color:var(--ink);padding:9px 14px;border-radius:999px;cursor:pointer;text-decoration:none;white-space:nowrap}
-@media (max-width:860px){.contact{grid-template-columns:1fr;padding:26px}.contact .plane{display:none}}
+.chart{border:1px solid var(--ink);background:var(--card);padding:22px 22px 16px}
+.chart-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:18px}
+.chart-h b{font:500 15px/1.3 var(--sans)}
+.chart-h span{color:var(--muted)}
+.bars{display:grid;gap:22px}
+.bar-g h4{margin:0 0 10px;display:flex;justify-content:space-between;font:500 15px/1.2 var(--sans)}
+.bar-g h4 em{font:400 26px/1 var(--serif);font-style:normal;color:var(--amber-ink)}
+.bar{display:grid;grid-template-columns:64px 1fr 44px;gap:12px;align-items:center;margin:7px 0;font-size:13.5px;color:var(--ink-2)}
+.bar i{display:block;height:18px;background:repeating-linear-gradient(135deg,var(--ink) 0 1.5px,transparent 1.5px 6px);border:1px solid var(--ink)}
+.bar i.after{background:var(--amber);border-color:var(--amber-ink)}
+.bar span:last-child{font-family:var(--mono);text-align:right;color:var(--ink)}
+.chart-f{margin-top:18px;padding-top:10px;border-top:1px solid var(--rule);color:var(--muted)}
 
-footer{background:var(--night);color:var(--on-night-muted);padding-block:34px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
-.soc{display:flex;gap:10px}
-.soc a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#ffffff10;border:1px solid #ffffff1f;color:#fff}
-.soc a:hover{background:var(--blue)}
-.soc svg{width:18px;height:18px}
-footer small{font-size:12.5px}
-/* ---------- DEV PROJECTS ---------- */
-.devs{padding-block:20px 70px}
-.devs .head{max-width:720px;margin-bottom:28px}
-.devs .head h2{font-size:clamp(28px,3vw,38px);margin-top:12px}
-.devs .head p{color:var(--muted);margin-top:12px}
-.dev-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.vz{grid-column:1/-1;display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center;padding:26px 30px;border-radius:22px;color:#F5ECD7;background:radial-gradient(400px 260px at 12% 50%,#B4530944,transparent 70%),linear-gradient(135deg,#17110A,#0B0A12);border:1px solid #5A4520;box-shadow:0 24px 60px -30px #3A2A0A}
-.vz-art svg{width:100%;max-width:200px;height:auto;display:block}
-.spin{transform-origin:100px 100px;animation:spin 24s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.vz-bd{display:grid;gap:10px;min-width:0}
-.vz h3{font-size:30px;background:linear-gradient(90deg,#FDE68A,#F59E0B);-webkit-background-clip:text;background-clip:text;color:transparent}
-.vz p{color:#D9CBAE;font-size:15.5px;max-width:68ch}
-.vz .state{justify-self:start;font-size:12px;font-weight:700;color:#FCD34D;border:1px solid #F59E0B66;background:#F59E0B1a;padding:5px 11px;border-radius:999px}
-.pills.dark > span{color:#FDE68A;background:#F59E0B1f}
-.dv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:8px;align-content:start;box-shadow:0 14px 34px -26px #1B2B6B;transition:transform .2s}
-.dv:hover{transform:translateY(-3px)}
-.dv-ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px}
-.dv h3{font-size:18px;margin-top:6px}
-.dv-m{font-size:12.5px;font-weight:700;color:var(--blue)}
-.dv p:last-child{font-size:14px;color:var(--muted)}
-@media (max-width:980px){.dev-grid{grid-template-columns:1fr 1fr}}
-@media (max-width:640px){.vz{grid-template-columns:1fr;padding:22px}.vz-art svg{max-width:130px}}
-@media (max-width:480px){.dev-grid{grid-template-columns:1fr}}
+.flow{margin-top:clamp(56px,7vw,88px)}
+.flow h3,.others h3{font:400 clamp(24px,2.6vw,32px)/1.2 var(--serif);margin:0 0 8px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);margin-top:26px;border-top:2px solid var(--ink)}
+.steps li{list-style:none;padding:16px 16px 18px 0;position:relative}
+.steps li+li{padding-left:16px;border-left:1px solid var(--rule)}
+.steps{padding:0}
+.steps .k{font:500 12px/1 var(--mono);color:var(--amber-ink);letter-spacing:.06em}
+.steps b{display:block;font:500 16px/1.3 var(--sans);margin:10px 0 6px}
+.steps p{margin:0;font-size:14.5px;color:var(--ink-2);line-height:1.5}
+.note{margin-top:18px;color:var(--ink-2);font-size:15px}
+.note b{font-weight:600;color:var(--ink)}
 
-/* ---------- DEMO TABS + DELIVERY RUN ---------- */
-.tabs{margin-top:22px;display:grid;gap:8px}
-.tabs button{display:flex;align-items:center;gap:10px;font:700 14.5px var(--f);text-align:left;color:#C9D4F5;background:#ffffff0a;border:1px solid #2A3E86;border-radius:14px;padding:13px 16px;cursor:pointer}
-.tabs button svg{width:20px;height:20px;color:var(--cyan)}
-.tabs button[aria-selected="true"]{background:var(--grad);color:#fff;border-color:transparent;box-shadow:0 12px 30px -12px #4B6BFF}
-.tabs button[aria-selected="true"] svg{color:#fff}
-.panels{min-width:0}
-.ctl{font:700 14px var(--f);border:1px solid #2F448F;background:#0A1436;color:#E2EAFF;border-radius:10px;padding:9px 13px;cursor:pointer;min-width:40px}
-.ctl.play{background:var(--grad);border-color:transparent}
-.route{overflow-x:auto}
-.route svg{display:block;width:100%;min-width:620px;height:auto}
-.route text{font:600 11px var(--f);fill:#9AA9D6}
-.bilan{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:500 13px/1.5 var(--mono);color:#D6E2FF;background:#0B1640;border:1px solid #23367A;border-radius:12px;padding:12px 14px}
-.bilan b{font-weight:500;color:#fff}
-.bilan .res{margin-left:auto}
-.tbl tr.todo td{opacity:.35}
-#panel-dep .tbl th,#panel-dep .tbl td{padding:10px 8px}
-#panel-dep .pill{font-size:11.5px;padding:4px 8px}
-.tbl tr.cur td{background:#2563EB1f}
+.others{margin-top:clamp(56px,7vw,88px)}
+.cols3{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(24px,4vw,56px);margin-top:20px}
+.item{border-top:1px solid var(--ink);padding:18px 0 26px}
+.item .mono{color:var(--muted)}
+.item h4{font:500 19px/1.3 var(--sans);margin:8px 0 8px}
+.item p{margin:0 0 12px;color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags > span{font:500 11.5px/1 var(--mono);letter-spacing:.03em;border:1px solid var(--rule);padding:6px 8px;color:var(--ink-2);background:var(--card)}
 
-section[id],article[id]{scroll-margin-top:84px}
-html{scroll-behavior:smooth}
+/* atelier (demo) */
+.atelier{border:1px solid var(--ink);background:var(--card)}
+.at-bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--ink);background:var(--paper-2)}
+.at-bar .mono{color:var(--ink-2)}
+.at-bar .ctrl{display:flex;flex-wrap:wrap;gap:10px}
+.at-bar label{display:flex;align-items:center;gap:8px;font:500 12px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+select{font:500 14px/1 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--ink);border-radius:0;padding:8px 30px 8px 10px;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;background-size:5px 5px;background-repeat:no-repeat}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--rule)}
+.kpis div{padding:16px 18px;border-left:1px solid var(--rule)}
+.kpis div:first-child{border-left:0}
+.kpis span{display:block;color:var(--muted);font:500 11.5px/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px}
+.kpis b{font:400 28px/1 var(--serif)}
+.at-body{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.tbl-wrap{overflow:auto;max-height:420px;border-right:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{position:sticky;top:0;background:var(--card);text-align:right;font:500 11px/1.2 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding:12px 12px 10px;border-bottom:1px solid var(--ink);white-space:nowrap}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+td{padding:9px 12px;border-bottom:1px solid var(--rule);text-align:right;font-feature-settings:"tnum" 1;white-space:nowrap}
+td:first-child{font-family:var(--mono);font-size:13px}
+.st{font:500 11px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;padding:4px 6px;border:1px solid currentColor;display:inline-block}
+.st.alert{color:var(--alert)} .st.warn{color:var(--warn)} .st.ok{color:var(--ok)}
+.trend{padding:18px}
+.trend h4{margin:0 0 4px;font:500 15px/1.3 var(--sans)}
+.trend p{margin:0 0 14px;color:var(--muted);font-size:13.5px}
+.trend svg{width:100%;height:auto;display:block}
+.trend svg text{font:500 10px var(--mono);fill:var(--muted)}
+.at-foot{padding:12px 18px;border-top:1px solid var(--ink);color:var(--ink-2);font-size:13.5px;background:var(--paper-2)}
+.code{margin-top:28px;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.code h3{font:400 26px/1.2 var(--serif);margin:0 0 10px}
+.code p{margin:0;color:var(--ink-2)}
+pre{margin:0;background:var(--ink);color:#E9E4D8;padding:20px 22px;overflow:auto;font:400 12.5px/1.65 var(--mono)}
+pre .c{color:#9AA3B5} pre .k{color:#F0B979} pre .s{color:#B8D8BE}
+
+/* thot */
+.thot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.thot h3{font:400 clamp(44px,6vw,72px)/1 var(--serif);margin:0 0 6px;letter-spacing:.02em}
+.stamp{display:inline-block;font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ok);border:1.5px solid var(--ok);padding:7px 10px;margin-bottom:22px}
+.thot ul{padding:0;margin:0;border-top:1px solid var(--ink)}
+.thot li{list-style:none;padding:12px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:28px 1fr;gap:8px}
+.thot li::before{content:"—";color:var(--amber-ink)}
+.honest{margin-top:20px;background:var(--paper-2);padding:16px 18px;font-size:15px;color:var(--ink-2);border-left:3px solid var(--amber)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.skills h3{font:500 12.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;margin:0 0 14px;color:var(--ink-2)}
+.sk{border-top:1px solid var(--ink);margin:0;padding:0}
+.sk li{list-style:none;display:grid;grid-template-columns:minmax(150px,.8fr) 1.6fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.sk li b{font-weight:600}
+.sk li > span{color:var(--ink-2);font-size:15.5px}
+.learning .sk li{grid-template-columns:1fr}
+.meter{display:flex;gap:4px;margin-top:8px}
+.meter i{width:22px;height:6px;background:var(--rule)}
+.meter i.on{background:var(--amber)}
+
+/* parcours */
+.cv{border-top:2px solid var(--ink)}
+.role{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:26px 0;border-bottom:1px solid var(--rule)}
+.role .when{font:500 12.5px/1.6 var(--mono);letter-spacing:.04em;color:var(--ink-2)}
+.role .when small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase}
+.role h3{font:400 24px/1.25 var(--serif);margin:0 0 4px}
+.role .org{color:var(--muted);margin:0 0 12px;font-size:15.5px}
+.role .promo{display:inline-block;font:500 11.5px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;background:var(--amber-soft);color:var(--amber-ink);padding:6px 8px;margin:0 0 12px}
+.role ul{margin:0;padding-left:18px;color:var(--ink-2)}
+.role li{margin:4px 0}
+.role li::marker{color:var(--amber-ink)}
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(20px,3vw,40px);margin-top:clamp(40px,5vw,64px)}
+.edu > div{border-top:1px solid var(--ink);padding:14px 0 22px}
+.edu b{display:block;font-weight:600;margin:6px 0 4px;line-height:1.35}
+.edu > div > span:not(.mono){color:var(--muted);font-size:14.5px}
+.edu .mono{color:var(--amber-ink)}
+.langs{margin-top:8px;color:var(--ink-2);font-size:15px}
+
+/* contact */
+.contact{padding:clamp(72px,10vw,130px) 0 clamp(48px,6vw,72px)}
+.contact p.big{color:var(--ink);font:400 clamp(48px,9vw,120px)/.95 var(--serif);letter-spacing:-.02em;margin:0 0 28px}
+.contact .big em{color:var(--amber-ink)}
+.contact p{max-width:38em;color:var(--ink-2);margin:0 0 36px;font-size:18px}
+.chan{border-top:2px solid var(--ink)}
+.chan div{display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--rule)}
+.chan .mono{color:var(--muted)}
+.chan a.v{font:400 clamp(20px,2.4vw,28px)/1.2 var(--serif);text-decoration:none;overflow-wrap:anywhere}
+.chan a.v:hover{color:var(--amber-ink)}
+.chan button{all:unset;cursor:pointer;font:500 12px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:3px}
+footer{border-top:1px solid var(--ink);padding:20px 0 28px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .nav{display:none}
+  .lang{margin-left:auto}
+  .steps{grid-template-columns:1fr 1fr}
+  .steps li{border-left:0 !important;padding-left:0 !important;border-bottom:1px solid var(--rule)}
+  .steps li:nth-child(even){padding-left:16px !important;border-left:1px solid var(--rule) !important}
+  .at-body{grid-template-columns:1fr}
+  .tbl-wrap{border-right:0;border-bottom:1px solid var(--rule)}
+  .edu{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .hero .grid,.about,.case,.thot,.skills,.code{grid-template-columns:1fr}
+  .portrait{max-width:420px;justify-self:start}
+  .ledger{grid-template-columns:1fr 1fr}
+  .ledger div{padding:18px 16px}
+  .ledger div:nth-child(3){border-left:0;padding-left:0}
+  .ledger div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .ledger div:first-child{padding-left:0}
+  .sh{grid-template-columns:1fr}
+  .sh p{grid-column:1}
+  .sh .n{margin-bottom:10px}
+  .indent{padding-left:0}
+  .cols3{grid-template-columns:1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .kpis div:nth-child(3){border-left:0}
+  .kpis div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .role{grid-template-columns:1fr;gap:8px}
+  .chan div{grid-template-columns:1fr auto}
+  .chan .mono{grid-column:1 / -1}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .brand small{display:none}
+  .steps{grid-template-columns:1fr}
+  .steps li:nth-child(even){padding-left:0 !important;border-left:0 !important}
+  .edu{grid-template-columns:1fr}
+  .pmr div{grid-template-columns:1fr;gap:4px}
+  .sk li{grid-template-columns:1fr;gap:4px}
+  .idcard div{grid-template-columns:96px 1fr}
+  .bar{grid-template-columns:52px 1fr 40px}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-/* contact spacing */
-.journey{padding-block:70px 90px}
-.contact-head{margin-bottom:22px}
-
-@media (prefers-reduced-motion:reduce){.float,.spin{animation:none}.btn,.pc,.sk,.dv{transition:none}}
+@media print{.top,.atelier,.lang{display:none}}
 </style>
-
-<style>body{margin:0}</style>
 </head>
 <body>
-<!-- shared icons -->
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <linearGradient id="g-logo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="41"><stop offset="0" stop-color="#22B8FF"/><stop offset=".5" stop-color="#4B6BFF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
-    <linearGradient id="gl" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="144" y2="60"><stop offset="0" stop-color="#22B8FF"/><stop offset=".5" stop-color="#4B6BFF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><clipPath id="glc"><rect x="0" y="10" width="144" height="50"/></clipPath>
-    <linearGradient id="g-main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22B8FF"/><stop offset=".5" stop-color="#4B6BFF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
-    <linearGradient id="g-glow" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1E40FF"/><stop offset="1" stop-color="#5EE1FF"/></linearGradient>
-    <linearGradient id="g-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#29C5F6" stop-opacity=".45"/><stop offset="1" stop-color="#29C5F6" stop-opacity="0"/></linearGradient>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
-    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
-    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-down" viewBox="0 0 24 24"><path d="m3 7 6 6 4-4 8 8M15 17h6v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 7.6 7 12a7 7 0 0 1-14 0c0-4.4 7-12 7-12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
-    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4M12 17v.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
-    <symbol id="i-pct" viewBox="0 0 24 24"><path d="M19 5 5 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="7" cy="7" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="17" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-    <symbol id="i-grad" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="m8 12 3 3 5-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m3 13 9 5 9-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
-    <symbol id="i-tree" viewBox="0 0 24 24"><rect x="2" y="9" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16" y="3" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16" y="15" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12h4m0-6v12m0-12h4m-4 12h4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14l-4-4M20 16H6l4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-    <symbol id="i-form" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-    <symbol id="i-in" viewBox="0 0 24 24"><path d="M6.5 9.5v8M6.5 6.5v.1M11 17.5v-4.6c0-1.9 1.3-3.4 3-3.4s3 1.2 3 3.4v4.6M11 9.5v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
-    <symbol id="i-git" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.8 2.3 5.8 2.6 5.8 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.4 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 7h11v9H2zM13 10h4l3 3v3h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 20c.6-3.5 3.3-5.5 6.5-5.5s5.9 2 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2 .8 3.2 2.6 3.5 5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  </defs>
+  <symbol id="logo" viewBox="0 0 100 100"><rect width="100" height="100" fill="#14213D"/><g fill="#F3EFE6"><path transform="translate(13.85 68) scale(0.0335 -0.0335)" d="M694 661 701 616Q576 576 499.0 539.0Q422 502 381.5 465.0Q341 428 326.0 386.0Q311 344 311 293Q311 208 355.5 167.0Q400 126 466 126Q516 126 553.5 146.0Q591 166 612.5 205.0Q634 244 634 303V766Q634 862 585.5 913.0Q537 964 439 964Q391 964 345.0 957.5Q299 951 272 939L322 985Q317 938 310.0 896.5Q303 855 294.0 824.5Q285 794 272 778Q258 760 229.5 749.5Q201 739 170 739Q129 739 106.5 754.5Q84 770 84 800Q84 843 125.5 886.5Q167 930 234.5 966.0Q302 1002 382.5 1024.0Q463 1046 539 1046Q659 1046 731.0 1011.0Q803 976 835.5 913.0Q868 850 868 765V189Q868 158 878.0 139.5Q888 121 906.0 112.5Q924 104 947 104Q978 104 1008.5 113.5Q1039 123 1072 144V110Q997 27 936.5 2.5Q876 -22 808 -22Q744 -22 706.0 5.0Q668 32 651.5 85.5Q635 139 632 216L638 213Q620 142 581.5 89.0Q543 36 488.5 7.5Q434 -21 368 -21Q238 -21 156.5 46.5Q75 114 75 239Q75 304 97.0 354.0Q119 404 183.0 449.5Q247 495 370.0 545.5Q493 596 694 661Z"/><path transform="translate(46.75 68) scale(0.0335 -0.0335)" d="M506 603 579 674 1094 59 1200 28V0H690V28L813 55L410 536H351V587H419L881 958L731 991V1024H1130V991L977 956ZM400 59 529 28V0H33V28L165 59V1286Q152 1293 128.5 1306.0Q105 1319 73.0 1337.5Q41 1356 2 1378V1399L391 1486H400V1311Z"/></g><rect y="91" width="30" height="9" fill="#D9822B"/></symbol>
 </svg>
 
-<header class="nav">
+<header class="top">
   <div class="wrap">
-    <a class="logo" href="#top">
-      <svg class="logo-mark" viewBox="0 0 144 64" aria-hidden="true"><g clip-path="url(#glc)"><path fill="url(#gl)" fill-rule="evenodd" d="M10 10H30L40 60H31L27.6 43H12.4L9 60H0Z M15.5 20H24.5V31H15.5Z"/><path fill="none" stroke="url(#gl)" stroke-width="9" stroke-linejoin="miter" stroke-miterlimit="10" d="M43.9 0 56.5 60 72 24 87.5 60 100.1 0"/><rect x="107" y="10" width="9" height="50" fill="url(#gl)"/><path fill="none" stroke="url(#gl)" stroke-width="9" d="M111 40 140 3M113 31 146 67"/></g></svg>
-      <div><b>Achija Kouassi KOUAME</b><span>Data Analyst</span></div>
+    <a class="brand" href="#top" aria-label="Achija Kouassi KOUAME, accueil">
+      <svg aria-hidden="true"><use href="#logo"/></svg>
+      <span><b>Achija Kouassi KOUAME</b><small><span class="fr">Data Analyst opérationnel</span><span class="en">Operational Data Analyst</span></small></span>
     </a>
-    <nav class="menu" aria-label="Sections">
-      <a href="#top" class="on"><span class="fr">Accueil</span><span class="en">Home</span></a>
-      <a href="#about"><span class="fr">Profil</span><span class="en">About</span></a>
-      <a href="#projects"><span class="fr">Projets</span><span class="en">Projects</span></a>
-      <a href="#dev"><span class="fr">Développement</span><span class="en">Development</span></a>
-      <a href="#dashboard"><span class="fr">Démos</span><span class="en">Demos</span></a>
-      <a href="#journey"><span class="fr">Parcours</span><span class="en">Experience</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#profil"><span class="fr">Profil</span><span class="en">Profile</span></a>
+      <a href="#cas"><span class="fr">Études de cas</span><span class="en">Case studies</span></a>
+      <a href="#atelier"><span class="fr">Atelier</span><span class="en">Workshop</span></a>
+      <a href="#thot">THOT</a>
+      <a href="#parcours"><span class="fr">Parcours</span><span class="en">Experience</span></a>
       <a href="#contact">Contact</a>
     </nav>
-    <div class="right">
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" id="btn-fr" data-set="fr">FR</button>
-        <button type="button" id="btn-en" data-set="en">EN</button>
-      </div>
-      <a class="btn primary sm" href="#contact"><span class="fr">Me contacter</span><span class="en">Contact</span><svg><use href="#i-arrow"/></svg></a>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button type="button" data-set="fr" aria-pressed="true">FR</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
     </div>
   </div>
 </header>
 
 <main id="top">
-<!-- ===== HERO ===== -->
-<section class="hero night">
+<!-- ================= HERO ================= -->
+<section class="hero">
   <div class="wrap">
-    <div>
-      <span class="badge"><i><svg><use href="#i-chart" style="color:#fff"/></svg></i>Data Analyst <span class="dot"></span> Operations &amp; BI</span>
-      <h1><span class="fr">Transformer la donnée terrain en <span class="grad-text">économies mesurables</span></span><span class="en">Turning field data into <span class="grad-text">measurable savings</span></span></h1>
-      <p class="lead"><span class="fr">Je suis <b>Achija Kouassi KOUAME</b>, Data Analyst opérationnel. Sur des centaines de sites télécom en Afrique de l'Ouest, j'ai bâti de zéro le suivi du carburant et réduit les pertes d'<b>environ 70 % en un an</b> (données anonymisées).</span><span class="en">I'm <b>Achija Kouassi KOUAME</b>, an operational Data Analyst. Across hundreds of telecom tower sites in West Africa, I built fuel monitoring from scratch and cut losses by <b>about 70% in one year</b> (anonymised data).</span></p>
-      <div class="cta">
-        <a class="btn primary" href="#projects"><span class="fr">Voir mes projets</span><span class="en">Explore my projects</span><svg><use href="#i-arrow"/></svg></a>
-        <a class="btn outline" href="#contact"><svg><use href="#i-mail"/></svg><span class="fr">Me contacter</span><span class="en">Get in touch</span></a>
+    <div class="grid">
+      <div>
+        <div class="file-tag mono">
+          <span><span class="fr">Data Analyst opérationnel</span><span class="en">Operational Data Analyst</span></span>
+          <span>Conakry · UTC+0</span>
+          <span>FR · EN</span>
+        </div>
+        <h1><span class="fr">Je transforme la donnée terrain en économies <em>mesurables</em>.</span><span class="en">I turn field data into <em>measurable</em> savings.</span></h1>
+        <p class="lead"><span class="fr">Sur des centaines de sites télécom en Afrique de l'Ouest, j'ai bâti de zéro le suivi du carburant. Résultat : <b>environ −70 % de pertes en un an</b>. Je fiabilise les relevés, je construis les contrôles et les tableaux de bord qui permettent de décider.</span><span class="en">Across hundreds of telecom tower sites in West Africa, I built fuel monitoring from scratch. The result: <b>about 70% fewer losses in one year</b>. I make field readings reliable and build the checks and dashboards people use to decide.</span></p>
+        <div class="actions">
+          <a class="btn" href="#cas"><span class="fr">Lire les études de cas</span><span class="en">Read the case studies</span> <span class="arrow">→</span></a>
+          <a class="link" href="#contact"><span class="fr">Me contacter</span><span class="en">Get in touch</span></a>
+        </div>
       </div>
-      <div class="chips">
-        <span>Conakry · UTC+0</span>
-        <span>FR · EN</span>
-      </div>
+      <figure class="portrait">
+        <div class="frame"><img src="assets/achija-kouame.jpg" width="640" height="800" alt="Portrait d'Achija Kouassi KOUAME en costume bleu marine"></div>
+        <figcaption class="mono"><span>A. K. KOUAME</span><span>Conakry, 2026</span></figcaption>
+        <dl class="idcard">
+          <div><dt><span class="fr">Poste</span><span class="en">Role</span></dt><dd><span class="fr">Chef de projet Télécom · Support Data Analyst</span><span class="en">Telecom Project Lead · Support Data Analyst</span></dd></div>
+          <div><dt><span class="fr">Outils</span><span class="en">Tools</span></dt><dd>Excel · Power BI · SQL</dd></div>
+          <div><dt><span class="fr">Terrain</span><span class="en">Field</span></dt><dd><span class="fr">Guinée, Sierra Leone, Libéria, Guinée-Bissau</span><span class="en">Guinea, Sierra Leone, Liberia, Guinea-Bissau</span></dd></div>
+        </dl>
+      </figure>
     </div>
 
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 560 440">
-        <defs>
-          <linearGradient id="h-panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B3A9A" stop-opacity=".55"/><stop offset="1" stop-color="#0A1440" stop-opacity=".35"/></linearGradient>
-          <linearGradient id="h-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FE3FF"/><stop offset="1" stop-color="#3D7BFF"/></linearGradient>
-          <linearGradient id="h-l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F6BFF"/><stop offset="1" stop-color="#1638B8"/></linearGradient>
-          <linearGradient id="h-r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E50E0"/><stop offset="1" stop-color="#0E2788"/></linearGradient>
-          <radialGradient id="h-floor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3D7BFF" stop-opacity=".7"/><stop offset="1" stop-color="#3D7BFF" stop-opacity="0"/></radialGradient>
-        </defs>
-        <!-- back panel: bars + line -->
-        <g class="float d2">
-          <path d="M300 40 L520 70 L520 300 L300 270 Z" fill="url(#h-panel)" stroke="#4F8BFF" stroke-opacity=".6"/>
-          <g fill="url(#g-glow)">
-            <rect x="330" y="160" width="14" height="64" rx="2" transform="skewY(7.8)"/>
-            <rect x="352" y="140" width="14" height="84" rx="2" transform="skewY(7.8)"/>
-            <rect x="374" y="150" width="14" height="74" rx="2" transform="skewY(7.8)"/>
-            <rect x="396" y="118" width="14" height="106" rx="2" transform="skewY(7.8)"/>
-            <rect x="418" y="128" width="14" height="96" rx="2" transform="skewY(7.8)"/>
-            <rect x="440" y="96" width="14" height="128" rx="2" transform="skewY(7.8)"/>
-            <rect x="462" y="80" width="14" height="144" rx="2" transform="skewY(7.8)"/>
-            <rect x="484" y="70" width="14" height="154" rx="2" transform="skewY(7.8)"/>
-          </g>
-          <path d="M318 262 L345 252 L368 262 L392 244 L414 252 L440 228 L462 236 L486 214 L508 200" fill="none" stroke="#6FE0FF" stroke-width="2.5" stroke-linecap="round"/>
-          <g fill="#6FE0FF"><circle cx="440" cy="228" r="3.5"/><circle cx="508" cy="200" r="4"/></g>
-        </g>
-        <!-- front-left panel: donut -->
-        <g class="float">
-          <path d="M150 110 L290 128 L290 268 L150 250 Z" fill="url(#h-panel)" stroke="#4F8BFF" stroke-opacity=".6"/>
-          <ellipse cx="220" cy="190" rx="44" ry="46" fill="none" stroke="#18307A" stroke-width="18"/>
-          <ellipse cx="220" cy="190" rx="44" ry="46" fill="none" stroke="url(#g-glow)" stroke-width="18" stroke-dasharray="210 290" transform="rotate(-80 220 190)"/>
-          <path d="M165 136h50M165 146h32" stroke="#7FA6FF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
-        </g>
-        <!-- side panel: list -->
-        <g class="float d3">
-          <path d="M440 300 L540 314 L540 380 L440 366 Z" fill="url(#h-panel)" stroke="#4F8BFF" stroke-opacity=".5"/>
-          <g stroke="#7FA6FF" stroke-width="3" stroke-linecap="round" opacity=".75"><path d="M456 322h60"/><path d="M456 336h44"/><path d="M456 350h52"/></g>
-        </g>
-        <!-- platform -->
-        <ellipse cx="250" cy="360" rx="210" ry="56" fill="url(#h-floor)"/>
-        <path d="M80 340 L250 270 L420 340 L250 410 Z" fill="#0C1C5C" stroke="#4F8BFF" stroke-width="1.5"/>
-        <path d="M80 340 L250 410 L250 424 L80 354 Z" fill="#081344"/>
-        <path d="M420 340 L250 410 L250 424 L420 354 Z" fill="#0B1A55"/>
-        <path d="M110 340 L250 283 L390 340 L250 397 Z" fill="none" stroke="#3D7BFF" stroke-opacity=".5"/>
-        <!-- cubes (isometric) -->
-        <g id="cube-stack">
-          <g transform="translate(250 300)">
-            <!-- cube helper drawn manually: top, left, right -->
-            <g><path d="M-30 -20 L0 -35 L30 -20 L0 -5 Z" fill="url(#h-top)"/><path d="M-30 -20 L0 -5 L0 30 L-30 15 Z" fill="url(#h-l)"/><path d="M30 -20 L0 -5 L0 30 L30 15 Z" fill="url(#h-r)"/></g>
-            <g transform="translate(-32 16)"><path d="M-30 -20 L0 -35 L30 -20 L0 -5 Z" fill="url(#h-top)"/><path d="M-30 -20 L0 -5 L0 30 L-30 15 Z" fill="url(#h-l)"/><path d="M30 -20 L0 -5 L0 30 L30 15 Z" fill="url(#h-r)"/></g>
-            <g transform="translate(32 16)"><path d="M-30 -20 L0 -35 L30 -20 L0 -5 Z" fill="url(#h-top)"/><path d="M-30 -20 L0 -5 L0 30 L-30 15 Z" fill="url(#h-l)"/><path d="M30 -20 L0 -5 L0 30 L30 15 Z" fill="url(#h-r)"/></g>
-            <g transform="translate(0 32)"><path d="M-30 -20 L0 -35 L30 -20 L0 -5 Z" fill="url(#h-top)"/><path d="M-30 -20 L0 -5 L0 30 L-30 15 Z" fill="url(#h-l)"/><path d="M30 -20 L0 -5 L0 30 L30 15 Z" fill="url(#h-r)"/></g>
-            <g transform="translate(0 -35)"><path d="M-30 -20 L0 -35 L30 -20 L0 -5 Z" fill="url(#h-top)"/><path d="M-30 -20 L0 -5 L0 30 L-30 15 Z" fill="url(#h-l)"/><path d="M30 -20 L0 -5 L0 30 L30 15 Z" fill="url(#h-r)"/></g>
-            <g transform="translate(-32 -19)"><path d="M-30 -20 L0 -35 L30 -20 L0 -5 Z" fill="url(#h-top)"/><path d="M-30 -20 L0 -5 L0 30 L-30 15 Z" fill="url(#h-l)"/><path d="M30 -20 L0 -5 L0 30 L30 15 Z" fill="url(#h-r)"/></g>
-            <g transform="translate(0 -70)" opacity=".95"><path d="M-30 -20 L0 -35 L30 -20 L0 -5 Z" fill="url(#h-top)"/><path d="M-30 -20 L0 -5 L0 30 L-30 15 Z" fill="url(#h-l)"/><path d="M30 -20 L0 -5 L0 30 L30 15 Z" fill="url(#h-r)"/></g>
-          </g>
-        </g>
-        <!-- floating KPI chip -->
-        <g class="float d2">
-          <rect x="40" y="200" width="128" height="64" rx="14" fill="#0B1640" stroke="#3D7BFF" stroke-opacity=".7"/>
-          <text x="56" y="226" fill="#9AA9D6" font-family="Manrope, sans-serif" font-size="11" font-weight="600">FUEL LOSSES</text>
-          <text x="56" y="252" fill="#5EE1FF" font-family="Manrope, sans-serif" font-size="24" font-weight="800">≈ −70%</text>
-        </g>
-      </svg>
-    </div>
-  </div>
-  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C 360 110, 720 10, 1080 50 S 1380 70, 1440 30 L1440 90 L0 90 Z" fill="var(--paper)"/><path d="M900 40 C 1100 10, 1300 0, 1440 10 L1440 26 C 1300 20, 1100 30, 900 52 Z" fill="#3D7BFF" opacity=".55"/></svg>
-</section>
-
-<!-- ===== ABOUT ===== -->
-<section class="about" id="about">
-  <div class="wrap grid">
-    <div>
-      <span class="kicker"><span class="fr">Profil</span><span class="en">About me</span></span>
-      <h2><span class="fr">Un analyste ancré dans le terrain</span><span class="en">A data analyst rooted in operations</span></h2>
-      <p class="txt"><span class="fr">J'aide les équipes opérationnelles à voir clair dans leurs chiffres : collecte fiable, contrôles automatiques, tableaux de bord pour la Direction. Avant la data, j'ai fait du réseau et du développement web, ce qui me permet de construire mes propres outils. Je m'appuie aussi sur les outils d'IA, notamment Claude et ChatGPT, pour aller plus vite dans l'analyse : écriture de requêtes et de scripts, exploration des données, rédaction des rapports, toujours en vérifiant les résultats.</span><span class="en">I help operations teams see clearly in their numbers: reliable collection, automatic checks, dashboards for management. Before data, I worked in networks and web development, so I build my own tools. I also use AI tools, mainly Claude and ChatGPT, to speed up my analysis: writing queries and scripts, exploring data and drafting reports, always checking the results.</span></p>
-      <div class="quote"><svg><use href="#i-trend"/></svg><span class="fr">Chaque litre perdu doit avoir une explication.</span><span class="en">Every litre lost needs an explanation.</span></div>
-    </div>
-    <div class="stats">
-      <div class="stat"><span class="ic"><svg><use href="#i-case"/></svg></span><div><b class="num">2+</b><span class="fr">ans en analyse de données opérationnelles</span><span class="en">years in operational data analysis</span></div></div>
-      <div class="stat"><span class="ic"><svg><use href="#i-down"/></svg></span><div><b class="num">≈ −70 %</b><span class="fr">de pertes carburant en un an</span><span class="en">fuel losses in one year</span></div></div>
-      <div class="stat"><span class="ic"><svg><use href="#i-globe"/></svg></span><div><b class="num">5</b><span class="fr">filiales sur les mêmes outils</span><span class="en">subsidiaries on the same tools</span></div></div>
-      <div class="stat"><span class="ic"><svg><use href="#i-layers"/></svg></span><div><b class="num">≈1 000</b><span class="fr">sites télécom suivis dans 4 pays</span><span class="en">telecom sites tracked in 4 countries</span></div></div>
-    </div>
-    <div class="skills-col">
-      <span class="kicker"><span class="fr">Compétences</span><span class="en">My skills</span></span>
-      <div class="skills-grid">
-        <div class="sk"><span class="lg" style="background:linear-gradient(135deg,#3776AB,#FFD43B)">Py</span><span>Python <span class="fr">· en apprentissage</span><span class="en">· learning</span></span></div>
-        <div class="sk"><span class="lg" style="background:linear-gradient(135deg,#336791,#5EA8FF)">SQL</span><span>SQL · MySQL · PostgreSQL</span></div>
-        <div class="sk"><span class="lg" style="background:linear-gradient(135deg,#F2C811,#E8A100)">BI</span><span>Power BI · DAX</span></div>
-        <div class="sk"><span class="lg" style="background:linear-gradient(135deg,#1D6F42,#33C481)">XL</span><span>Excel <span class="fr">avancé</span><span class="en">advanced</span></span></div>
-        <div class="sk"><span class="lg" style="background:linear-gradient(135deg,#8B5CF6,#22B8FF)">AI</span><span><span class="fr">IA · Claude, ChatGPT</span><span class="en">AI · Claude, ChatGPT</span></span></div>
-        <div class="sk"><span class="lg" style="background:linear-gradient(135deg,#0EA5E9,#6366F1)">&lt;/&gt;</span><span><span class="fr">Dév. web</span><span class="en">Web dev</span></span></div>
-        <div class="sk"><span class="lg" style="background:linear-gradient(135deg,#C8102E,#FF6B6B)">SP</span><span>SPSS <span class="fr">· en apprentissage</span><span class="en">· learning</span></span></div>
-        <div class="sk"><span class="lg" style="background:linear-gradient(135deg,#FF6C37,#FF9900)">cP</span><span><span class="fr">Admin. mail</span><span class="en">Mail admin</span></span></div>
-      </div>
+    <div class="ledger">
+      <div class="hl"><b class="num">≈ −70<small>%</small></b><span class="fr">de pertes carburant en un an, pour un client télécom</span><span class="en">fuel losses in one year, for a telecom client</span></div>
+      <div><b class="num">≈ 1 000</b><span class="fr">sites télécom suivis dans 4 pays</span><span class="en">telecom sites tracked in 4 countries</span></div>
+      <div><b class="num">5</b><span class="fr">filiales sur les mêmes outils de suivi</span><span class="en">subsidiaries on the same tracking tools</span></div>
+      <div><b class="num">2<small>+</small></b><span class="fr">ans d'analyse de données opérationnelles</span><span class="en">years of operational data analysis</span></div>
     </div>
   </div>
 </section>
 
-<!-- ===== PROJECT CARDS ===== -->
-<section class="projects" id="projects">
-  <div class="wrap grid">
-    <div class="intro">
-      <span class="kicker"><span class="fr">Mes projets</span><span class="en">My projects</span></span>
-      <h2><span class="fr">Des solutions déployées sur le terrain</span><span class="en">Real-world data solutions</span></h2>
-      <p><span class="fr">Quatre réalisations menées dans mon poste actuel. Les données clients sont confidentielles et ont été anonymisées.</span><span class="en">Four pieces of work from my current role. Client data is confidential and has been anonymised.</span></p>
-      <a class="btn primary sm" href="#cases"><span class="fr">Voir les études de cas</span><span class="en">Read the case studies</span><svg><use href="#i-arrow"/></svg></a>
-    </div>
-    <div class="pcards">
-      <a class="pc" href="#case-1">
-        <div class="art">
-          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F59E0B"/><stop offset=".55" stop-color="#7C3AED"/><stop offset="1" stop-color="#1E1B4B"/></linearGradient></defs>
-            <rect width="320" height="200" fill="url(#sky1)"/><circle cx="240" cy="96" r="26" fill="#FDE68A" opacity=".85"/>
-            <rect x="0" y="150" width="320" height="50" fill="#0F172A"/>
-            <g fill="#CBD5E1"><rect x="40" y="96" width="70" height="58" rx="6"/><ellipse cx="75" cy="96" rx="35" ry="8" fill="#E2E8F0"/><rect x="120" y="110" width="56" height="44" rx="5"/><ellipse cx="148" cy="110" rx="28" ry="6" fill="#E2E8F0"/></g>
-            <g stroke="#94A3B8" stroke-width="2"><path d="M40 112h70M40 128h70M120 124h56M120 138h56"/></g>
-            <path d="M206 154V70l10-10 10 10v84" fill="none" stroke="#1F2937" stroke-width="5"/><path d="M206 90h20M206 112h20M206 134h20" stroke="#1F2937" stroke-width="3"/>
-            <g fill="#FDE68A"><circle cx="216" cy="58" r="3"/></g>
-          </svg>
-          <span class="tag" style="background:#16A34A">Analytics</span>
-        </div>
-        <div class="bd"><h3><span class="fr">Suivi des vols de carburant</span><span class="en">Fuel theft monitoring</span></h3><p><span class="fr">Détection des pertes site par site et réconciliation mensuelle avec le client.</span><span class="en">Site-by-site loss detection and monthly reconciliation with the client.</span></p><span class="more"><span class="fr">Voir le projet</span><span class="en">View project</span> <svg width="14" height="14"><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a class="pc" href="#case-2">
-        <div class="art">
-          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#E0F2FE"/></linearGradient></defs>
-            <rect width="320" height="200" fill="url(#sky2)"/><rect y="150" width="320" height="50" fill="#64748B"/><path d="M0 170h320" stroke="#E2E8F0" stroke-width="3" stroke-dasharray="24 18"/>
-            <rect x="60" y="88" width="150" height="56" rx="26" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="2"/><path d="M80 116h110" stroke="#9CA3AF" stroke-width="2"/>
-            <path d="M210 100h38l22 22v26h-60Z" fill="#F59E0B"/><rect x="222" y="106" width="22" height="16" rx="2" fill="#1E293B"/>
-            <rect x="56" y="140" width="214" height="8" fill="#1F2937"/>
-            <g fill="#111827"><circle cx="92" cy="152" r="12"/><circle cx="130" cy="152" r="12"/><circle cx="236" cy="152" r="12"/></g><g fill="#9CA3AF"><circle cx="92" cy="152" r="5"/><circle cx="130" cy="152" r="5"/><circle cx="236" cy="152" r="5"/></g>
-          </svg>
-          <span class="tag" style="background:#2F6BFF">Operations</span>
-        </div>
-        <div class="bd"><h3><span class="fr">Suivi standard des dépotages</span><span class="en">Fuel delivery tracking</span></h3><p><span class="fr">Système de collecte unique déployé dans 5 filiales.</span><span class="en">One data-collection system rolled out in 5 subsidiaries.</span></p><span class="more"><span class="fr">Voir le projet</span><span class="en">View project</span> <svg width="14" height="14"><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a class="pc" href="#case-3">
-        <div class="art">
-          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1640"/><stop offset="1" stop-color="#050B1F"/></linearGradient></defs>
-            <rect width="320" height="200" fill="url(#sky3)"/>
-            <rect x="24" y="24" width="272" height="152" rx="10" fill="#0E1B47" stroke="#2F448F"/>
-            <g fill="url(#g-glow)"><rect x="44" y="110" width="12" height="46" rx="2"/><rect x="62" y="96" width="12" height="60" rx="2"/><rect x="80" y="104" width="12" height="52" rx="2"/><rect x="98" y="80" width="12" height="76" rx="2"/><rect x="116" y="70" width="12" height="86" rx="2"/></g>
-            <path d="M150 140 L176 126 L198 132 L222 104 L246 112 L276 78" fill="none" stroke="#5EE1FF" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="230" cy="58" r="18" fill="none" stroke="#18307A" stroke-width="8"/><circle cx="230" cy="58" r="18" fill="none" stroke="#8B5CF6" stroke-width="8" stroke-dasharray="70 120" transform="rotate(-90 230 58)"/>
-            <g stroke="#3D5AA8" stroke-width="4" stroke-linecap="round"><path d="M44 44h60M44 58h40"/></g>
-          </svg>
-          <span class="tag" style="background:#7C3AED">Power BI</span>
-        </div>
-        <div class="bd"><h3><span class="fr">Rapport Power BI multi-pays</span><span class="en">Multi-country Power BI report</span></h3><p><span class="fr">9 tables reliées, contrôles croisés et reporting Direction.</span><span class="en">9 linked tables, cross-checks and management reporting.</span></p><span class="more"><span class="fr">Voir le projet</span><span class="en">View project</span> <svg width="14" height="14"><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a class="pc" href="#case-4">
-        <div class="art">
-          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#0B1640"/></linearGradient></defs>
-            <rect width="320" height="200" fill="url(#sky4)"/>
-            <g fill="#13245E" stroke="#2F5BD8"><rect x="34" y="30" width="56" height="140" rx="6"/><rect x="100" y="30" width="56" height="140" rx="6"/><rect x="166" y="30" width="56" height="140" rx="6"/><rect x="232" y="30" width="56" height="140" rx="6"/></g>
-            <g fill="#22D3EE"><circle cx="46" cy="48" r="3"/><circle cx="112" cy="48" r="3"/><circle cx="178" cy="48" r="3"/><circle cx="244" cy="48" r="3"/><circle cx="46" cy="84" r="3"/><circle cx="178" cy="84" r="3"/><circle cx="244" cy="120" r="3"/><circle cx="112" cy="120" r="3"/></g>
-            <g stroke="#3D5AA8" stroke-width="3"><path d="M54 48h28M120 48h28M186 48h28M252 48h28M54 84h28M120 84h28M186 84h28M252 84h28M54 120h28M120 120h28M186 120h28M252 120h28"/></g>
-            <rect x="110" y="134" width="100" height="44" rx="10" fill="#fff"/><path d="M118 142l42 22 42-22" fill="none" stroke="#2F6BFF" stroke-width="4" stroke-linejoin="round"/>
-          </svg>
-          <span class="tag" style="background:#0891B2">IT</span>
-        </div>
-        <div class="bd"><h3><span class="fr">Messagerie du groupe</span><span class="en">Group email system</span></h3><p><span class="fr">Serveur mail mis en place et administré pour 9 pays, 79 comptes.</span><span class="en">Mail server set up and run for 9 countries, 79 accounts.</span></p><span class="more"><span class="fr">Voir le projet</span><span class="en">View project</span> <svg width="14" height="14"><use href="#i-arrow"/></svg></span></div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CASE STUDIES ===== -->
-<section class="cases" id="cases">
+<!-- ================= PROFIL ================= -->
+<section class="block" id="profil">
   <div class="wrap">
-    <div class="head">
-      <span class="kicker"><span class="fr">Études de cas</span><span class="en">Case studies</span></span>
-      <h2><span class="fr">Problème, méthode, résultat</span><span class="en">Problem, method, result</span></h2>
-      <p><span class="fr">À mon arrivée, aucun fichier standard n'existait pour suivre les activités télécom ni les dépotages. Tout ce qui suit a été conçu par moi.</span><span class="en">When I joined, no standard file existed to track telecom activity or fuel deliveries. Everything below was designed by me.</span></p>
+    <div class="sh"><span class="n">01</span><h2><span class="fr">Profil</span><span class="en">Profile</span></h2></div>
+    <div class="about indent">
+      <div>
+        <p class="big"><span class="fr">J'aide les équipes opérationnelles à voir clair dans leurs chiffres : une collecte fiable, des contrôles qui repèrent les écarts, des tableaux de bord que la Direction lit vraiment.</span><span class="en">I help operations teams see clearly in their numbers: reliable data collection, checks that catch the gaps, and dashboards management actually reads.</span></p>
+        <p><span class="fr">Avant la data, j'ai fait du réseau et du développement web. C'est ce qui me permet de construire mes propres outils. J'utilise aussi des outils d'IA pour aller plus vite (requêtes, exploration, rédaction), en vérifiant toujours les résultats.</span><span class="en">Before data, I worked in networks and web development, which is why I build my own tools. I also use AI tools to move faster (queries, exploration, writing), and I always check the results.</span></p>
+        <p><span class="fr">Mon cap : passer de l'analyse au <b>Data Engineering</b>, de la donnée terrain au pipeline. J'apprends Python et SPSS, et je le dis tel quel.</span><span class="en">Where I'm heading: from analysis to <b>Data Engineering</b>, from field data to pipelines. I'm learning Python and SPSS, and I say so plainly.</span></p>
+        <p class="quote"><span class="fr">« Chaque litre perdu doit avoir une explication. »</span><span class="en">“Every litre lost needs an explanation.”</span></p>
+      </div>
+      <ul class="facts">
+        <li><span class="fr">Basé à</span><span class="en">Based in</span><span>Conakry, Guinée</span></li>
+        <li><span class="fr">Secteurs</span><span class="en">Sectors</span><span><span class="fr">Télécom · énergie · sécurité</span><span class="en">Telecom · energy · security</span></span></li>
+        <li><span class="fr">Spécialité</span><span class="en">Focus</span><span><span class="fr">Pertes, consommation, réconciliation</span><span class="en">Losses, consumption, reconciliation</span></span></li>
+        <li><span class="fr">Reporting</span><span class="en">Reporting</span><span><span class="fr">Hebdo · mensuel · annuel</span><span class="en">Weekly · monthly · yearly</span></span></li>
+        <li><span class="fr">Langues</span><span class="en">Languages</span><span><span class="fr">Français · anglais professionnel</span><span class="en">French · professional English</span></span></li>
+        <li><span class="fr">Données</span><span class="en">Data</span><span><span class="fr">Clients anonymisés</span><span class="en">Clients anonymised</span></span></li>
+      </ul>
     </div>
-
-    <article class="case" id="case-1">
-      <div class="case-top">
-        <div><h3><span class="fr">Réduire les pertes de carburant sur les sites télécom</span><span class="en">Cutting fuel losses on telecom tower sites</span></h3><p class="sub"><span class="fr">Guinée &amp; Sierra Leone · 2024–2026</span><span class="en">Guinea &amp; Sierra Leone · 2024–2026</span></p></div>
-        <div class="pills"><span>Excel</span><span>Power BI</span><span>DAX</span><span><span class="fr">Réconciliation</span><span class="en">Reconciliation</span></span></div>
-      </div>
-      <div class="pmr">
-        <div><span class="k"><span class="fr">Problème</span><span class="en">Problem</span></span><p><span class="fr">Les groupes électrogènes consommaient bien plus que prévu. Les écarts n'étaient ni mesurés site par site, ni expliqués, ni défendables face au client.</span><span class="en">Site generators burned far more fuel than expected. Gaps were not measured per site, not explained, and could not be argued with the client.</span></p></div>
-        <div><span class="k"><span class="fr">Méthode</span><span class="en">Method</span></span><p><span class="fr">Consommation théorique par site comparée au bilan réel des cuves. Chaque écart est classé, justifié, puis réconcilié chaque mois avec le client. Formation d'une équipe d'analystes dédiée.</span><span class="en">Theoretical consumption per site compared with the real tank balance. Each gap is categorised, justified, then reconciled monthly with the client. A dedicated analyst team trained.</span></p></div>
-        <div><span class="k"><span class="fr">Résultat</span><span class="en">Result</span></span><p><span class="fr">Environ −70 % de pertes en Guinée en un an. En Sierra Leone, environ −60 % deux mois après une mission d'un mois sur place. Chiffres anonymisés, exprimés en indice.</span><span class="en">About −70% losses in Guinea in one year. In Sierra Leone, about −60% two months after a one-month field mission. Anonymised figures, shown as an index.</span></p></div>
-      </div>
-      <div class="formula"><span class="fr"><b>Perte</b> = (niveau début + dépotages + appoints − niveau fin) − <b>heures de marche × conso. horaire de référence</b></span><span class="en"><b>Loss</b> = (start level + deliveries + top-ups − end level) − <b>run hours × reference litres per hour</b></span></div>
-      <div class="ba">
-        <div class="ba-card"><div class="t"><span><span class="fr">Guinée · indice (avant = 100)</span><span class="en">Guinea · index (before = 100)</span></span><b class="grad-text num">≈ −70 %</b></div>
-          <div class="ba-row"><span><span class="fr">Avant</span><span class="en">Before</span></span><div class="tr"><i style="width:100%"></i></div><b class="num">100</b></div>
-          <div class="ba-row"><span><span class="fr">Après</span><span class="en">After</span></span><div class="tr"><i class="a" style="width:30%"></i></div><b class="num">≈ 30</b></div></div>
-        <div class="ba-card"><div class="t"><span><span class="fr">Sierra Leone · indice (avant = 100)</span><span class="en">Sierra Leone · index (before = 100)</span></span><b class="grad-text num">≈ −60 %</b></div>
-          <div class="ba-row"><span><span class="fr">Avant</span><span class="en">Before</span></span><div class="tr"><i style="width:100%"></i></div><b class="num">100</b></div>
-          <div class="ba-row"><span><span class="fr">Après</span><span class="en">After</span></span><div class="tr"><i class="a" style="width:40%"></i></div><b class="num">≈ 40</b></div></div>
-      </div>
-    </article>
-
-    <article class="case" id="case-2">
-      <div class="case-top">
-        <div><h3><span class="fr">Un système de collecte standard pour 5 filiales</span><span class="en">A standard data-collection system for 5 subsidiaries</span></h3><p class="sub"><span class="fr">Guinée, Sierra Leone, Libéria, Guinée-Bissau, Côte d'Ivoire</span><span class="en">Guinea, Sierra Leone, Liberia, Guinea-Bissau, Côte d'Ivoire</span></p></div>
-        <div class="pills"><span>Excel</span><span><span class="fr">Modélisation</span><span class="en">Data modelling</span></span><span><span class="fr">Qualité des données</span><span class="en">Data quality</span></span></div>
-      </div>
-      <p class="note"><span class="fr">Des fichiers maîtres reliés par un identifiant de site unique, remplis chaque jour par les analystes et les équipes terrain. Les sites télécom suivis sont répartis sur 4 pays : Guinée, Sierra Leone, Libéria et Guinée-Bissau. Les données circulent dans cet ordre :</span><span class="en">Master files linked by one site ID, filled in daily by analysts and field teams. The telecom sites tracked span 4 countries: Guinea, Sierra Leone, Liberia and Guinea-Bissau. Data flows in this order:</span></p>
-      <div class="flow">
-        <div><h4><span class="fr">Référentiel sites</span><span class="en">Site master data</span></h4><p><span class="fr">≈1 000 sites : configuration, puissance, cuve, conso. de référence, équipe.</span><span class="en">≈1,000 sites: setup, power, tank, reference use, team.</span></p></div>
-        <div><h4><span class="fr">Relevé quotidien</span><span class="en">Daily report</span></h4><p><span class="fr">Niveau de cuve et index du groupe, avec un taux de fiabilité par analyste.</span><span class="en">Tank level and generator index, with a reliability rate per analyst.</span></p></div>
-        <div><h4><span class="fr">Registres terrain</span><span class="en">Field registers</span></h4><p><span class="fr">Dépotages (écart avant/après, délai), appoints (doublons), incidents (fuites).</span><span class="en">Deliveries (before/after gap, delay), top-ups (duplicates), incidents (leaks).</span></p></div>
-        <div><h4><span class="fr">Analyse mensuelle</span><span class="en">Monthly analysis</span></h4><p><span class="fr">Conso. théorique vs réelle, perte par site et par zone, cause de chaque écart.</span><span class="en">Expected vs actual use, loss per site and zone, cause of each gap.</span></p></div>
-        <div><h4><span class="fr">Réconciliation</span><span class="en">Reconciliation</span></h4><p><span class="fr">Pertes envoyées, contestées et validées avec le client.</span><span class="en">Losses claimed, disputed and agreed with the client.</span></p></div>
-      </div>
-      <p class="note"><span class="fr">En Guinée sur 2026 : près de 2 700 dépotages contrôlés et plus de 5 700 appoints d'urgence enregistrés.</span><span class="en">In Guinea in 2026: almost 2,700 checked deliveries and over 5,700 emergency top-ups logged.</span></p>
-    </article>
-
-    <article class="case" id="case-3">
-      <div class="case-top">
-        <div><h3><span class="fr">Un rapport Power BI qui centralise tous les pays</span><span class="en">One Power BI report for every country</span></h3><p class="sub"><span class="fr">Reporting Direction · hebdo, mensuel, annuel</span><span class="en">Management reporting · weekly, monthly, yearly</span></p></div>
-        <div class="pills"><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
-      </div>
-      <p class="note"><span class="fr">Le rapport relie 9 tables (référentiel, relevés, dépotages, appoints, données client, pertes, calendrier, mesures, journal) et remplace les synthèses faites à la main.</span><span class="en">The report links 9 tables (master data, readings, deliveries, top-ups, client data, losses, calendar, measures, log) and replaces hand-built summaries.</span></p>
-      <div class="pbi">
-        <div><span class="ic"><svg><use href="#i-chart"/></svg></span><p><b><span class="fr">Tableaux de bord</span><span class="en">Dashboards</span></b><span><span class="fr">KPI, pertes et consommation par pays, zone et site.</span><span class="en">KPIs, losses and use by country, zone and site.</span></span></p></div>
-        <div><span class="ic"><svg><use href="#i-tree"/></svg></span><p><b><span class="fr">Dépotages et appoints</span><span class="en">Deliveries &amp; top-ups</span></b><span><span class="fr">Arbre de décomposition pour remonter à la cause d'un écart.</span><span class="en">Decomposition tree to trace a gap to its cause.</span></span></p></div>
-        <div><span class="ic"><svg><use href="#i-swap"/></svg></span><p><b><span class="fr">Contrôles croisés</span><span class="en">Cross-checks</span></b><span><span class="fr">Nos relevés comparés aux données du client.</span><span class="en">Our readings compared with the client's data.</span></span></p></div>
-        <div><span class="ic"><svg><use href="#i-cal"/></svg></span><p><b><span class="fr">Rapport hebdomadaire</span><span class="en">Weekly report</span></b><span><span class="fr">Synthèse prête à envoyer à la Direction.</span><span class="en">A summary ready for management.</span></span></p></div>
-        <div><span class="ic"><svg><use href="#i-pin"/></svg></span><p><b><span class="fr">Détail par site</span><span class="en">Site detail</span></b><span><span class="fr">Carte et historique de consommation.</span><span class="en">Map and consumption history.</span></span></p></div>
-        <div><span class="ic"><svg><use href="#i-form"/></svg></span><p><b><span class="fr">Filtres multi-niveaux</span><span class="en">Multi-level filters</span></b><span><span class="fr">Par pays, zone, analyste, mois et semaine.</span><span class="en">By country, zone, analyst, month and week.</span></span></p></div>
-      </div>
-    </article>
-
-    <article class="case" id="case-4">
-      <div class="case-top">
-        <div><h3><span class="fr">Messagerie professionnelle du groupe</span><span class="en">Group-wide business email</span></h3><p class="sub"><span class="fr">9 pays · administrateur unique</span><span class="en">9 countries · sole administrator</span></p></div>
-        <div class="pills"><span>cPanel</span><span><span class="fr">Administration</span><span class="en">Administration</span></span><span>Support</span></div>
-      </div>
-      <div class="pmr">
-        <div><span class="k"><span class="fr">Contexte</span><span class="en">Context</span></span><p><span class="fr">Les filiales n'avaient pas de messagerie commune. J'ai mis en place le serveur mail du groupe pour les 9 pays.</span><span class="en">Subsidiaries had no shared email. I set up the group's mail server for all 9 countries.</span></p></div>
-        <div><span class="k"><span class="fr">Ce que je gère</span><span class="en">What I run</span></span><p><span class="fr">79 comptes : création, modification, restrictions, désactivation, signatures, spam, sauvegardes et restaurations.</span><span class="en">79 accounts: creation, changes, restrictions, deactivation, signatures, spam, backups and restores.</span></p></div>
-        <div><span class="k"><span class="fr">Et aussi</span><span class="en">Also</span></span><p><span class="fr">Support aux utilisateurs et création d'un canal de communication commun à toutes les filiales.</span><span class="en">User support and a shared communication channel across all subsidiaries.</span></p></div>
-      </div>
-    </article>
   </div>
 </section>
 
-<!-- ===== DEV PROJECTS ===== -->
-<section class="devs" id="dev">
+<!-- ================= ÉTUDES DE CAS ================= -->
+<section class="block" id="cas">
   <div class="wrap">
-    <div class="head">
-      <span class="kicker"><span class="fr">Développement</span><span class="en">Development</span></span>
-      <h2><span class="fr">Je construis aussi mes outils</span><span class="en">I also build my own tools</span></h2>
-      <p><span class="fr">Avant la data, j'ai développé des sites et des applications web. Je continue aujourd'hui avec un assistant IA personnel.</span><span class="en">Before data, I built websites and web apps. Today I keep building, with a personal AI assistant.</span></p>
+    <div class="sh"><span class="n">02</span><h2><span class="fr">Études de cas</span><span class="en">Case studies</span></h2>
+      <p><span class="fr">Réalisations menées dans mon poste actuel. À mon arrivée, aucun fichier standard n'existait pour suivre l'activité télécom ni les dépotages : tout ce qui suit a été conçu par moi. Les données clients sont confidentielles et anonymisées.</span><span class="en">Work from my current role. When I joined, no standard file existed to track telecom activity or fuel deliveries: everything below was designed by me. Client data is confidential and anonymised.</span></p>
     </div>
-    <div class="dev-grid">
-      <article class="vz">
-        <div class="vz-art" aria-hidden="true">
-          <svg viewBox="0 0 200 200">
-            <defs><radialGradient id="vz-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FBBF24" stop-opacity=".55"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient>
-            <linearGradient id="vz-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset=".5" stop-color="#F59E0B"/><stop offset="1" stop-color="#B45309"/></linearGradient></defs>
-            <circle cx="100" cy="100" r="96" fill="url(#vz-glow)"/>
-            <circle cx="100" cy="100" r="70" fill="none" stroke="url(#vz-gold)" stroke-width="1.5" opacity=".7"/>
-            <circle cx="100" cy="100" r="52" fill="none" stroke="url(#vz-gold)" stroke-width="1" stroke-dasharray="3 6" class="spin"/>
-            <path d="M40 100 Q100 52 160 100 Q100 148 40 100Z" fill="none" stroke="url(#vz-gold)" stroke-width="4" stroke-linejoin="round"/>
-            <circle cx="100" cy="100" r="17" fill="url(#vz-gold)"/><circle cx="100" cy="100" r="7" fill="#1A1206"/>
-            <path d="M84 118 Q78 140 64 146M100 117 V150" fill="none" stroke="url(#vz-gold)" stroke-width="3.5" stroke-linecap="round"/>
-          </svg>
+
+    <div class="case indent">
+      <div>
+        <h3><span class="fr">Réduire les pertes de carburant sur les sites télécom</span><span class="en">Cutting fuel losses on telecom tower sites</span></h3>
+        <div class="meta mono"><span><span class="fr">Guinée & Sierra Leone</span><span class="en">Guinea & Sierra Leone</span></span><span>2024 – 2026</span><span>Excel · Power BI · DAX</span></div>
+        <dl class="pmr">
+          <div><dt><span class="fr">Problème</span><span class="en">Problem</span></dt><dd><span class="fr">Les groupes électrogènes consommaient bien plus que prévu. Les écarts n'étaient ni mesurés site par site, ni expliqués, ni défendables face au client.</span><span class="en">Site generators burned far more fuel than expected. Gaps were not measured per site, not explained, and could not be argued with the client.</span></dd></div>
+          <div><dt><span class="fr">Méthode</span><span class="en">Method</span></dt><dd><span class="fr">Consommation théorique par site comparée au bilan réel des cuves. Chaque écart est classé, justifié, puis réconcilié chaque mois avec le client. Formation d'une équipe d'analystes dédiée.</span><span class="en">Theoretical consumption per site compared with the real tank balance. Each gap is categorised, justified, then reconciled monthly with the client. A dedicated analyst team trained.</span></dd></div>
+          <div><dt><span class="fr">Résultat</span><span class="en">Result</span></dt><dd><span class="fr">Environ −70 % de pertes en Guinée en un an. En Sierra Leone, environ −60 % deux mois après une mission d'un mois sur place.</span><span class="en">About −70% losses in Guinea in one year. In Sierra Leone, about −60% two months after a one-month field mission.</span></dd></div>
+        </dl>
+        <div class="formula"><small><span class="fr">Règle de calcul</span><span class="en">Calculation rule</span></small><span class="fr">Perte = (niveau début + dépotages + appoints − niveau fin) − heures de marche × conso. horaire de référence</span><span class="en">Loss = (start level + deliveries + top-ups − end level) − run hours × reference litres per hour</span></div>
+      </div>
+      <figure class="chart" style="margin:0">
+        <div class="chart-h"><b><span class="fr">Pertes mensuelles, avant et après</span><span class="en">Monthly losses, before and after</span></b><span class="mono"><span class="fr">Indice, avant = 100</span><span class="en">Index, before = 100</span></span></div>
+        <div class="bars">
+          <div class="bar-g">
+            <h4><span class="fr">Guinée</span><span class="en">Guinea</span><em class="num">≈ −70 %</em></h4>
+            <div class="bar"><span class="fr">Avant</span><span class="en">Before</span><i style="width:100%"></i><span>100</span></div>
+            <div class="bar"><span class="fr">Après</span><span class="en">After</span><i class="after" style="width:30%"></i><span>≈ 30</span></div>
+          </div>
+          <div class="bar-g">
+            <h4>Sierra Leone<em class="num">≈ −60 %</em></h4>
+            <div class="bar"><span class="fr">Avant</span><span class="en">Before</span><i style="width:100%"></i><span>100</span></div>
+            <div class="bar"><span class="fr">Après</span><span class="en">After</span><i class="after" style="width:40%"></i><span>≈ 40</span></div>
+          </div>
         </div>
-        <div class="vz-bd">
-          <span class="state"><span class="fr">Projet terminé</span><span class="en">Completed</span></span>
-          <h3>THOT</h3>
-          <p><span class="fr">Assistant virtuel IA multiplateforme, conçu et construit seul avec l'aide d'outils d'IA : application PC, application mobile installable (PWA), gestion des tâches et rappels, chat IA, commande vocale et contrôle du PC à distance.</span><span class="en">A cross-platform AI assistant I designed and built on my own with the help of AI coding tools: PC app, installable mobile app (PWA), tasks and reminders, AI chat, voice commands and remote PC control.</span></p>
-          <div class="pills dark"><span>React · TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>WebSocket</span><span>PWA</span><span><span class="fr">API d'IA</span><span class="en">AI APIs</span></span></div>
+        <figcaption class="chart-f mono"><span class="fr">Données anonymisées · Guinée : un an · Sierra Leone : deux mois</span><span class="en">Anonymised data · Guinea: one year · Sierra Leone: two months</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="flow indent">
+      <h3><span class="fr">Un système de collecte standard pour 5 filiales</span><span class="en">One standard data-collection system for 5 subsidiaries</span></h3>
+      <div class="meta mono"><span><span class="fr">Guinée, Sierra Leone, Libéria, Guinée-Bissau, Côte d'Ivoire</span><span class="en">Guinea, Sierra Leone, Liberia, Guinea-Bissau, Côte d'Ivoire</span></span><span><span class="fr">Excel · modélisation · qualité des données</span><span class="en">Excel · data modelling · data quality</span></span></div>
+      <p style="margin:0;color:var(--ink-2);max-width:46em"><span class="fr">Des fichiers maîtres reliés par un identifiant de site unique, remplis chaque jour par les analystes et les équipes terrain. La donnée circule dans cet ordre :</span><span class="en">Master files linked by one site ID, filled in daily by analysts and field teams. Data flows in this order:</span></p>
+      <ol class="steps">
+        <li><span class="k">A</span><b><span class="fr">Référentiel sites</span><span class="en">Site master data</span></b><p><span class="fr">≈ 1 000 sites : configuration, puissance, cuve, conso. de référence, équipe.</span><span class="en">≈ 1,000 sites: setup, power, tank, reference use, team.</span></p></li>
+        <li><span class="k">B</span><b><span class="fr">Relevé quotidien</span><span class="en">Daily report</span></b><p><span class="fr">Niveau de cuve et index du groupe, avec un taux de fiabilité par analyste.</span><span class="en">Tank level and generator index, with a reliability rate per analyst.</span></p></li>
+        <li><span class="k">C</span><b><span class="fr">Registres terrain</span><span class="en">Field registers</span></b><p><span class="fr">Dépotages, appoints (doublons), incidents (fuites).</span><span class="en">Deliveries, top-ups (duplicates), incidents (leaks).</span></p></li>
+        <li><span class="k">D</span><b><span class="fr">Analyse mensuelle</span><span class="en">Monthly analysis</span></b><p><span class="fr">Conso. théorique contre réelle, perte par site et par zone, cause de chaque écart.</span><span class="en">Expected vs actual use, loss per site and zone, cause of each gap.</span></p></li>
+        <li><span class="k">E</span><b><span class="fr">Réconciliation</span><span class="en">Reconciliation</span></b><p><span class="fr">Pertes envoyées, contestées et validées avec le client.</span><span class="en">Losses claimed, disputed and agreed with the client.</span></p></li>
+      </ol>
+      <p class="note"><span class="fr">En Guinée sur 2026 : <b>près de 2 700 dépotages contrôlés</b> et <b>plus de 5 700 appoints d'urgence enregistrés</b>.</span><span class="en">In Guinea in 2026: <b>almost 2,700 checked deliveries</b> and <b>over 5,700 emergency top-ups logged</b>.</span></p>
+    </div>
+
+    <div class="others indent">
+      <div class="cols3">
+        <div class="item">
+          <span class="mono">Power BI · DAX · Power Query</span>
+          <h4><span class="fr">Un rapport Power BI pour tous les pays</span><span class="en">One Power BI report for every country</span></h4>
+          <p><span class="fr">9 tables reliées (référentiel, relevés, dépotages, appoints, données client, pertes, calendrier, mesures, journal). Il remplace les synthèses faites à la main : KPI par pays, zone et site, arbre de décomposition des écarts, contrôles croisés avec les données du client, rapport hebdomadaire prêt pour la Direction.</span><span class="en">9 linked tables (master data, readings, deliveries, top-ups, client data, losses, calendar, measures, log). It replaces hand-built summaries: KPIs by country, zone and site, a decomposition tree for gaps, cross-checks against the client's data, and a weekly report ready for management.</span></p>
+          <div class="tags"><span><span class="fr">Hebdo · mensuel · annuel</span><span class="en">Weekly · monthly · yearly</span></span><span><span class="fr">Filtres multi-niveaux</span><span class="en">Multi-level filters</span></span></div>
         </div>
-      </article>
-      <article class="dv">
-        <span class="dv-ic" style="background:linear-gradient(135deg,#2563EB,#7C3AED)">D</span>
-        <h3>Digifaz.com</h3>
-        <p class="dv-m"><span class="fr">Site web · 2021–2022</span><span class="en">Website · 2021–2022</span></p>
-        <p><span class="fr">Site de l'entreprise Digifaz : analyse du besoin, cahier des charges et réalisation.</span><span class="en">Company website for Digifaz: needs analysis, specification and build.</span></p>
-      </article>
-      <article class="dv">
-        <span class="dv-ic" style="background:linear-gradient(135deg,#16A34A,#84CC16)">E</span>
-        <h3>Epiceriz.com</h3>
-        <p class="dv-m"><span class="fr">E-commerce · gestion de stock</span><span class="en">E-commerce · inventory</span></p>
-        <p><span class="fr">Boutique en ligne d'ustensiles de cuisine africaine, avec un module de gestion de stock accessible sur le réseau interne de l'entreprise.</span><span class="en">Online shop for African kitchenware, with an inventory module available on the company's internal network.</span></p>
-      </article>
-      <article class="dv">
-        <span class="dv-ic" style="background:linear-gradient(135deg,#0891B2,#22D3EE)">I</span>
-        <h3>Inscript</h3>
-        <p class="dv-m"><span class="fr">Application web</span><span class="en">Web application</span></p>
-        <p><span class="fr">Conception et développement de l'application.</span><span class="en">Design and development of the application.</span></p>
-      </article>
-      <article class="dv">
-        <span class="dv-ic" style="background:linear-gradient(135deg,#475569,#94A3B8)">+</span>
-        <h3><span class="fr">Projets clients</span><span class="en">Client projects</span></h3>
-        <p class="dv-m"><span class="fr">Sites et applications</span><span class="en">Sites and apps</span></p>
-        <p><span class="fr">D'autres projets pour des clients externes, du cahier des charges au prototype.</span><span class="en">Other projects for external clients, from specification to prototype.</span></p>
-      </article>
+        <div class="item">
+          <span class="mono">cPanel · <span class="fr">administration</span><span class="en">administration</span></span>
+          <h4><span class="fr">La messagerie professionnelle du groupe</span><span class="en">The group's business email</span></h4>
+          <p><span class="fr">Les filiales n'avaient pas de messagerie commune. J'ai mis en place le serveur mail du groupe pour 9 pays et j'administre 79 comptes : création, restrictions, signatures, spam, sauvegardes et restaurations, support aux utilisateurs.</span><span class="en">Subsidiaries had no shared email. I set up the group's mail server for 9 countries and run 79 accounts: creation, restrictions, signatures, spam, backups and restores, user support.</span></p>
+          <div class="tags"><span><span class="fr">9 pays</span><span class="en">9 countries</span></span><span><span class="fr">79 comptes</span><span class="en">79 accounts</span></span></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ===== INTERACTIVE DASHBOARD ===== -->
-<section class="dash night" id="dashboard">
-  <div class="wrap grid">
-    <div class="intro">
-      <span class="kicker"><svg width="18" height="18"><use href="#i-chart"/></svg><span class="fr">Tableau de bord interactif</span><span class="en">Interactive dashboard</span></span>
-      <h2><span class="fr">Testez mes outils en direct</span><span class="en">Try my tools live</span></h2>
-      <p><span class="fr">Deux versions réduites de ce que j'utilise au quotidien : le suivi des pertes par site, et le suivi d'une tournée de dépotage, de la citerne jusqu'à la livraison sur site.</span><span class="en">Two small versions of what I use every day: loss tracking per site, and tracking a fuel delivery run, from the tanker to each site.</span></p>
-      <div class="tabs" role="tablist" aria-label="Demo">
-        <button type="button" role="tab" id="tab-loss" aria-selected="true" aria-controls="panel-loss"><svg><use href="#i-drop"/></svg><span class="fr">Pertes carburant</span><span class="en">Fuel losses</span></button>
-        <button type="button" role="tab" id="tab-dep" aria-selected="false" aria-controls="panel-dep"><svg><use href="#i-truck"/></svg><span class="fr">Tournée de dépotage</span><span class="en">Delivery run</span></button>
-      </div>
-      <span class="tagdemo"><span class="fr">Données simulées · sites fictifs</span><span class="en">Simulated data · fictional sites</span></span>
+<!-- ================= ATELIER ================= -->
+<section class="block" id="atelier">
+  <div class="wrap">
+    <div class="sh"><span class="n">03</span><h2><span class="fr">Atelier</span><span class="en">Workshop</span></h2>
+      <p><span class="fr">Une version réduite de l'outil que j'utilise au quotidien : le suivi des pertes site par site. Changez de zone ou de mois. Les données sont simulées et les sites fictifs.</span><span class="en">A small version of the tool I use every day: loss tracking site by site. Change the zone or the month. The data is simulated and the sites are fictional.</span></p>
     </div>
-    <div class="panels">
-    <div class="panel" id="panel-loss" role="tabpanel" aria-labelledby="tab-loss">
-      <div class="panel-top">
-        <h3><svg><use href="#i-drop"/></svg><span class="fr">Suivi des pertes carburant</span><span class="en">Fuel loss overview</span></h3>
-        <div class="filters">
-          <label for="f-zone" class="sr" style="position:absolute;left:-9999px">Zone</label><select id="f-zone"></select>
-          <label for="f-month" class="sr" style="position:absolute;left:-9999px">Month</label><select id="f-month"></select>
+    <div class="atelier">
+      <div class="at-bar">
+        <span class="mono"><span class="fr">Suivi des pertes carburant</span><span class="en">Fuel loss tracking</span></span>
+        <div class="ctrl">
+          <label>Zone <select id="f-zone" aria-label="Zone"></select></label>
+          <label><span class="fr">Mois</span><span class="en">Month</span> <select id="f-month" aria-label="Mois / Month"></select></label>
         </div>
       </div>
       <div class="kpis">
-        <div class="kpi"><span class="ki" style="background:#29C5F622;color:#29C5F6"><svg><use href="#i-drop"/></svg></span><div><b id="k-loss">–</b><span class="fr">Pertes du mois</span><span class="en">Losses this month</span></div></div>
-        <div class="kpi"><span class="ki" style="background:#8B5CF622;color:#A78BFA"><svg><use href="#i-pct"/></svg></span><div><b id="k-rate">–</b><span class="fr">Taux de perte</span><span class="en">Loss rate</span></div></div>
-        <div class="kpi"><span class="ki" style="background:#F43F5E22;color:#FB7185"><svg><use href="#i-alert"/></svg></span><div><b id="k-alert">–</b><span class="fr">Sites en alerte</span><span class="en">Sites on alert</span></div></div>
-        <div class="kpi"><span class="ki" style="background:#22C55E22;color:#4ADE80"><svg><use href="#i-down"/></svg></span><div><b id="k-trend">–</b><span class="fr">Depuis janvier</span><span class="en">Since January</span></div></div>
+        <div><span class="fr">Pertes du mois</span><span class="en">Losses this month</span><b class="num" id="k-loss">–</b></div>
+        <div><span class="fr">Taux de perte</span><span class="en">Loss rate</span><b class="num" id="k-rate">–</b></div>
+        <div><span class="fr">Sites en alerte</span><span class="en">Sites on alert</span><b class="num" id="k-alert">–</b></div>
+        <div><span class="fr">Depuis janvier</span><span class="en">Since January</span><b class="num" id="k-trend">–</b></div>
       </div>
-      <div class="chart" id="chart"></div>
-      <div class="tbl">
-        <table>
-          <thead><tr><th>Site</th><th>Zone</th><th><span class="fr">Heures</span><span class="en">Run h</span></th><th><span class="fr">Conso. théo.</span><span class="en">Expected</span></th><th><span class="fr">Conso. réelle</span><span class="en">Actual</span></th><th><span class="fr">Perte</span><span class="en">Loss</span></th><th><span class="fr">Statut</span><span class="en">Status</span></th></tr></thead>
-          <tbody id="tbody"></tbody>
-        </table>
-      </div>
-      <p class="rule"><span class="fr">Règle d'alerte : perte &gt; 10 % de la conso. théorique et &gt; 50 L. « À surveiller » : entre 5 et 10 %.</span><span class="en">Alert rule: loss &gt; 10% of expected use and &gt; 50 L. "Watch": between 5% and 10%.</span></p>
-    </div>
-
-    <div class="panel" id="panel-dep" role="tabpanel" aria-labelledby="tab-dep" hidden>
-      <div class="panel-top">
-        <h3><svg><use href="#i-truck"/></svg><span class="fr">Suivi d'une tournée de dépotage</span><span class="en">Fuel delivery run tracking</span></h3>
-        <div class="filters">
-          <label for="f-tour" style="position:absolute;left:-9999px">Tour</label><select id="f-tour"></select>
-          <button type="button" class="ctl" id="dep-prev" aria-label="Previous stop">‹</button>
-          <button type="button" class="ctl play" id="dep-play"><span class="fr">Lecture</span><span class="en">Play</span></button>
-          <button type="button" class="ctl" id="dep-next" aria-label="Next stop">›</button>
+      <div class="at-body">
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Site</th><th>Zone</th><th><span class="fr">Heures</span><span class="en">Run h</span></th><th><span class="fr">Théo. (L)</span><span class="en">Expected (L)</span></th><th><span class="fr">Réelle (L)</span><span class="en">Actual (L)</span></th><th><span class="fr">Perte (L)</span><span class="en">Loss (L)</span></th><th><span class="fr">Statut</span><span class="en">Status</span></th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div class="trend">
+          <h4><span class="fr">Pertes mensuelles</span><span class="en">Monthly losses</span></h4>
+          <p><span class="fr">Litres, zone sélectionnée. Le mois choisi est en orange.</span><span class="en">Litres, selected zone. The chosen month is in orange.</span></p>
+          <div id="trend"></div>
         </div>
       </div>
-      <div class="kpis">
-        <div class="kpi"><span class="ki" style="background:#29C5F622;color:#29C5F6"><svg><use href="#i-truck"/></svg></span><div><b id="d-load">–</b><span class="fr">Chargé au dépôt</span><span class="en">Loaded at depot</span></div></div>
-        <div class="kpi"><span class="ki" style="background:#22C55E22;color:#4ADE80"><svg><use href="#i-check"/></svg></span><div><b id="d-deliv">–</b><span class="fr">Livré sur sites</span><span class="en">Delivered to sites</span></div></div>
-        <div class="kpi"><span class="ki" style="background:#8B5CF622;color:#A78BFA"><svg><use href="#i-drop"/></svg></span><div><b id="d-left">–</b><span class="fr">Reste en citerne</span><span class="en">Left in tanker</span></div></div>
-        <div class="kpi"><span class="ki" style="background:#F43F5E22;color:#FB7185"><svg><use href="#i-alert"/></svg></span><div><b id="d-flags">–</b><span class="fr">Écarts détectés</span><span class="en">Gaps found</span></div></div>
-      </div>
-      <div class="route" id="route"></div>
-      <div class="bilan" id="bilan"></div>
-      <div class="tbl">
-        <table>
-          <thead><tr><th>Site</th><th><span class="fr">Heure</span><span class="en">Time</span></th><th><span class="fr">Niv. remonté</span><span class="en">Reported</span></th><th><span class="fr">Niv. trouvé</span><span class="en">Found</span></th><th><span class="fr">Prévu</span><span class="en">Planned</span></th><th><span class="fr">Livré</span><span class="en">Delivered</span></th><th><span class="fr">Niv. après</span><span class="en">After</span></th><th><span class="fr">Écart après</span><span class="en">Gap after</span></th><th><span class="fr">Statut</span><span class="en">Status</span></th></tr></thead>
-          <tbody id="dbody"></tbody>
-        </table>
-      </div>
-      <p class="rule"><span class="fr">Contrôles : « écart avant » si le niveau trouvé par le dépoteur est inférieur de plus de 30 L au niveau remonté par l'analyste ; « écart après » si le niveau après livraison diffère de plus de 2 % de (niveau trouvé + quantité livrée). Bilan citerne : chargé − livré − reste.</span><span class="en">Checks: "gap before" if the level found by the delivery team is more than 30 L below the level reported by the analyst; "gap after" if the level after delivery differs by more than 2% from (level found + quantity delivered). Tanker balance: loaded − delivered − remaining.</span></p>
+      <div class="at-foot"><span class="fr">Règle d'alerte : perte supérieure à 10 % de la conso. théorique et à 50 L. « À surveiller » : entre 5 et 10 %.</span><span class="en">Alert rule: loss above 10% of expected use and above 50 L. “Watch”: between 5% and 10%.</span></div>
     </div>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="code-grid">
-      <div class="code">
-        <header><i><b></b><b></b><b></b></i><span>SQL · PostgreSQL</span></header>
+
+    <div class="code">
+      <div>
+        <h3><span class="fr">La même règle, en SQL</span><span class="en">The same rule, in SQL</span></h3>
+        <p><span class="fr">Le contrôle mensuel tel que je l'écris en PostgreSQL : bilan par site, perte, puis statut. Le même calcul tourne aujourd'hui dans Excel et Power BI.</span><span class="en">The monthly check as I write it in PostgreSQL: balance per site, loss, then status. The same calculation runs today in Excel and Power BI.</span></p>
+      </div>
 <pre><code><span class="k">WITH</span> bilan <span class="k">AS</span> (
   <span class="k">SELECT</span> r.site_id, s.zone, r.mois,
-         r.niveau_debut + <span class="k">COALESCE</span>(d.qte, 0)
-           - r.niveau_fin              <span class="k">AS</span> conso_reelle,
-         r.heures_marche * s.cph_ref   <span class="k">AS</span> conso_theo
+         r.niveau_debut + <span class="k">COALESCE</span>(d.qte, 0) - r.niveau_fin <span class="k">AS</span> conso_reelle,
+         r.heures_marche * s.cph_ref                    <span class="k">AS</span> conso_theo
   <span class="k">FROM</span> releves_mensuels r
   <span class="k">JOIN</span> sites s <span class="k">USING</span> (site_id)
   <span class="k">LEFT JOIN</span> (
-    <span class="k">SELECT</span> site_id,
-           date_trunc(<span class="s">'month'</span>, date_livraison)::date <span class="k">AS</span> mois,
+    <span class="k">SELECT</span> site_id, date_trunc(<span class="s">'month'</span>, date_livraison)::date <span class="k">AS</span> mois,
            <span class="k">SUM</span>(quantite) <span class="k">AS</span> qte
-    <span class="k">FROM</span> livraisons  <span class="c">-- dépotages + appoints</span>
+    <span class="k">FROM</span> livraisons            <span class="c">-- dépotages + appoints</span>
     <span class="k">GROUP BY</span> 1, 2
   ) d <span class="k">USING</span> (site_id, mois)
 )
 <span class="k">SELECT</span> site_id, zone, mois,
        round(conso_reelle - conso_theo) <span class="k">AS</span> perte_l,
        <span class="k">CASE</span>
-         <span class="k">WHEN</span> conso_reelle - conso_theo
-              &gt; greatest(50, 0.10 * conso_theo) <span class="k">THEN</span> <span class="s">'ALERTE'</span>
-         <span class="k">WHEN</span> conso_reelle - conso_theo
-              &gt; 0.05 * conso_theo            <span class="k">THEN</span> <span class="s">'A SURVEILLER'</span>
+         <span class="k">WHEN</span> conso_reelle - conso_theo &gt; greatest(50, 0.10 * conso_theo) <span class="k">THEN</span> <span class="s">'ALERTE'</span>
+         <span class="k">WHEN</span> conso_reelle - conso_theo &gt; 0.05 * conso_theo            <span class="k">THEN</span> <span class="s">'A SURVEILLER'</span>
          <span class="k">ELSE</span> <span class="s">'OK'</span>
        <span class="k">END</span> <span class="k">AS</span> statut
 <span class="k">FROM</span> bilan
 <span class="k">ORDER BY</span> perte_l <span class="k">DESC</span>;</code></pre>
-      </div>
-      <div class="code">
-        <header><i><b></b><b></b><b></b></i><span>Python · pandas · <span class="fr">exercice d'apprentissage</span><span class="en">learning exercise</span></span></header>
-<pre><code><span class="k">import</span> pandas <span class="k">as</span> pd
-
-df = pd.read_csv(<span class="s">"releves_journaliers.csv"</span>,
-                 parse_dates=[<span class="s">"date"</span>])
-df[<span class="s">"conso_theo"</span>] = df[<span class="s">"heures_marche"</span>] * df[<span class="s">"cph_ref"</span>]
-df[<span class="s">"ecart"</span>] = df[<span class="s">"conso_reelle"</span>] - df[<span class="s">"conso_theo"</span>]
-
-<span class="c"># Score robuste par site (médiane / MAD) :</span>
-<span class="c"># un vol isolé ne fausse pas la référence du site</span>
-g = df.groupby(<span class="s">"site_id"</span>)[<span class="s">"ecart"</span>]
-med = g.transform(<span class="s">"median"</span>)
-mad = g.transform(<span class="k">lambda</span> s: (s - s.median()).abs().median())
-df[<span class="s">"score"</span>] = 0.6745 * (df[<span class="s">"ecart"</span>] - med) / mad.replace(0, pd.NA)
-
-alertes = df[(df[<span class="s">"score"</span>] &gt; 3.5) &amp; (df[<span class="s">"ecart"</span>] &gt; 20)]
-<span class="k">print</span>(alertes.sort_values(<span class="s">"ecart"</span>, ascending=<span class="k">False</span>)
-              [[<span class="s">"date"</span>, <span class="s">"site_id"</span>, <span class="s">"ecart"</span>, <span class="s">"score"</span>]]
-              .head(10))</code></pre>
-      </div>
     </div>
   </div>
 </section>
 
-<!-- ===== JOURNEY ===== -->
-<section class="journey" id="journey">
-  <div class="wrap grid">
-    <div>
-      <span class="kicker"><span class="fr">Expérience</span><span class="en">Experience</span></span>
-      <h2><span class="fr">Parcours professionnel</span><span class="en">Professional journey</span></h2>
-      <div class="tl">
-        <div class="tl-i">
-          <span class="when"><span class="fr">Sept. 2024 – aujourd'hui · Conakry, Guinée</span><span class="en">Sept 2024 – present · Conakry, Guinea</span></span>
-          <span class="promo"><span class="fr">Chef de projet Télécom depuis août 2025</span><span class="en">Telecom Project Lead since Aug 2025</span></span>
-          <h3><span class="fr">Support Data Analyst, puis Chef de projet Télécom</span><span class="en">Support Data Analyst, then Telecom Project Lead</span> <span class="org">· Africa Armor Security Group (ex-Titan Sécurité Guinée)</span></h3>
-          <ul>
-            <li><span class="fr">Pilote le suivi carburant des sites télécom d'opérateurs clients : environ −70 % de pertes en Guinée en un an.</span><span class="en">Lead fuel monitoring of operator telecom sites: about −70% losses in Guinea in one year.</span></li>
-            <li><span class="fr">Conçu et déployé les outils de suivi standard dans 5 filiales.</span><span class="en">Designed and rolled out standard tracking tools in 5 subsidiaries.</span></li>
-            <li><span class="fr">Formé les analystes carburant et les agents de dépotage ; suivi du recrutement du projet Sierra Leone.</span><span class="en">Trained fuel analysts and delivery agents; managed hiring for the Sierra Leone project.</span></li>
-            <li><span class="fr">Mission en Sierra Leone (juillet 2026) : pertes réduites d'environ 60 % en deux mois.</span><span class="en">Sierra Leone mission (July 2026): losses cut by about 60% in two months.</span></li>
-            <li><span class="fr">Tableaux de bord et projections pour la Direction ; coordination avec le NOC ; administration de la messagerie du groupe.</span><span class="en">Dashboards and forecasts for management; NOC coordination; group email administration.</span></li>
-          </ul>
-        </div>
-        <div class="tl-i">
-          <span class="when"><span class="fr">Avr. 2023 – mars 2024 · Abidjan</span><span class="en">Apr 2023 – Mar 2024 · Abidjan</span></span>
-          <h3><span class="fr">Stagiaire Grid Administration</span><span class="en">Grid Administration Intern</span> <span class="org">· IHS Towers</span></h3>
-          <ul>
-            <li><span class="fr">Contrôle et validation des factures d'électricité des sites télécom.</span><span class="en">Checked and approved telecom site electricity bills.</span></li>
-            <li><span class="fr">Analyse de consommation pour construire le fichier de provisions.</span><span class="en">Analysed consumption to build the provisions file.</span></li>
-          </ul>
-        </div>
-        <div class="tl-i">
-          <span class="when">2021 – 2022 · Abidjan</span>
-          <h3><span class="fr">Développeur web</span><span class="en">Web developer</span> <span class="org">· DIGIFAZ, BSK Event &amp; Consulting</span></h3>
-          <ul><li><span class="fr">Cahiers des charges, sites WordPress et application web.</span><span class="en">Requirements, WordPress sites and a web application.</span></li></ul>
-        </div>
-      </div>
-    </div>
-    <div>
-      <span class="kicker"><span class="fr">Formation</span><span class="en">Education</span></span>
-      <h2><span class="fr">Apprentissage continu</span><span class="en">Continuous learning</span></h2>
-      <div class="edu">
-        <div><span class="ic"><svg><use href="#i-chart"/></svg></span><p><b><span class="fr">Visualisation de données Power BI</span><span class="en">Data visualisation with Power BI</span></b><span>Groupe CFIG · Conakry · 2025</span></p></div>
-        <div><span class="ic"><svg><use href="#i-trend"/></svg></span><p><b><span class="fr">Cours de data visualisation</span><span class="en">Data visualisation courses</span></b><span>Coursera · <span class="fr">en ligne</span><span class="en">online</span> · 2025</span></p></div>
-        <div><span class="ic"><svg><use href="#i-check"/></svg></span><p><b><span class="fr">Cours de nettoyage de données</span><span class="en">Data cleaning courses</span></b><span>OpenClassrooms · <span class="fr">en ligne</span><span class="en">online</span> · 2025</span></p></div>
-        <div><span class="ic"><svg><use href="#i-grad"/></svg></span><p><b><span class="fr">Licence Réseaux et Génie Logiciel</span><span class="en">Bachelor's, Networks &amp; Software Eng.</span></b><span>Groupe PIGIER · Abidjan · 2022 · <span class="fr">mention Très bien à la soutenance</span><span class="en">thesis defended with highest honours</span></span></p></div>
-        <div><span class="ic"><svg><use href="#i-globe"/></svg></span><p><b>AWS re/Start · Cloud Computing</b><span>Abidjan · 2022</span></p></div>
-        <div><span class="ic"><svg><use href="#i-check"/></svg></span><p><b><span class="fr">BTS Informatique, Développement d'Applications (IDA)</span><span class="en">BTS in Computing, Application Development</span></b><span>Groupe PIGIER · Abidjan · 2021</span></p></div>
-      </div>
-      <div class="langs"><span><span class="fr">Français · courant</span><span class="en">French · fluent</span></span><span><span class="fr">Anglais · professionnel</span><span class="en">English · professional working proficiency</span></span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CONTACT ===== -->
-<section class="contact-wrap" id="contact">
+<!-- ================= THOT ================= -->
+<section class="block" id="thot">
   <div class="wrap">
-    <div class="contact-head"><span class="kicker">Contact</span></div>
-    <div class="contact">
+    <div class="sh"><span class="n">04</span><h2><span class="fr">Projet personnel</span><span class="en">Personal project</span></h2></div>
+    <div class="thot indent">
       <div>
-        <h2><svg viewBox="0 0 24 24"><path d="M7 4h10v4a5 5 0 0 1-10 0V4Z" fill="#FBBF24"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4" fill="none" stroke="#FBBF24" stroke-width="2"/><path d="M12 13v4M8 21h8l-1-4H9l-1 4Z" fill="#F59E0B"/></svg><span class="fr">Échangeons</span><span class="en">Let's talk</span></h2>
-        <p><span class="fr">Une question sur mes études de cas, mes méthodes ou un sujet data ? Basé à Conakry (UTC+0), je réponds en français et en anglais.</span><span class="en">A question about my case studies, my methods or a data topic? Based in Conakry (UTC+0), I reply in French and English.</span></p>
+        <span class="stamp"><span class="fr">Projet terminé</span><span class="en">Completed</span></span>
+        <h3>THOT</h3>
+        <p style="font:400 22px/1.4 var(--serif);margin:0 0 18px"><span class="fr">Un assistant virtuel IA multiplateforme, conçu et construit seul.</span><span class="en">A cross-platform AI virtual assistant, designed and built on my own.</span></p>
+        <div class="tags"><span>React · TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>WebSocket</span><span>PWA</span><span><span class="fr">API d'IA</span><span class="en">AI APIs</span></span></div>
       </div>
-      <div class="links">
-        <div class="lk"><span class="ic"><svg><use href="#i-mail"/></svg></span><div class="t"><span>Email</span><b id="mail">kouameachija7@gmail.com</b></div><button type="button" id="copy-mail"><span class="fr">Copier</span><span class="en">Copy</span></button></div>
-        <div class="lk"><span class="ic"><svg><use href="#i-in"/></svg></span><div class="t"><span>LinkedIn</span><b>achija-kouame</b></div><a class="go" href="https://www.linkedin.com/in/achija-kouame/" target="_blank" rel="noopener"><span class="fr">Ouvrir</span><span class="en">Open</span></a></div>
-        <div class="lk"><span class="ic"><svg><use href="#i-git"/></svg></span><div class="t"><span>GitHub</span><b>achijaKouame</b></div><a class="go" href="https://github.com/achijaKouame" target="_blank" rel="noopener"><span class="fr">Ouvrir</span><span class="en">Open</span></a></div>
+      <div>
+        <ul>
+          <li><span class="fr">Application PC et application mobile installable (PWA)</span><span class="en">Desktop app and installable mobile app (PWA)</span></li>
+          <li><span class="fr">Gestion des tâches et des rappels</span><span class="en">Tasks and reminders</span></li>
+          <li><span class="fr">Chat IA et commande vocale</span><span class="en">AI chat and voice commands</span></li>
+          <li><span class="fr">Contrôle du PC à distance</span><span class="en">Remote PC control</span></li>
+        </ul>
+        <p class="honest"><span class="fr">Je l'ai construit avec l'aide d'outils d'IA pour le code, en m'appuyant sur mes bases en développement web et en bases de données. Ce projet m'a appris à concevoir un produit de bout en bout ; il ne fait pas de moi un développeur logiciel.</span><span class="en">I built it with AI coding tools, on top of my background in web development and databases. It taught me to design a product end to end; it does not make me a software developer.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPÉTENCES ================= -->
+<section class="block" id="competences">
+  <div class="wrap">
+    <div class="sh"><span class="n">05</span><h2><span class="fr">Compétences</span><span class="en">Skills</span></h2>
+      <p><span class="fr">Séparées honnêtement : ce que j'utilise en production, et ce que j'apprends.</span><span class="en">Split honestly: what I use in production, and what I'm learning.</span></p>
+    </div>
+    <div class="skills indent">
+      <div>
+        <h3><span class="fr">Utilisées au quotidien</span><span class="en">Used every day</span></h3>
+        <ul class="sk">
+          <li><b><span class="fr">Reporting et KPI</span><span class="en">Reporting & KPIs</span></b><span><span class="fr">Rapports hebdomadaires, mensuels et annuels pour la Direction</span><span class="en">Weekly, monthly and yearly reports for management</span></span></li>
+          <li><b><span class="fr">Excel avancé</span><span class="en">Advanced Excel</span></b><span><span class="fr">Fichiers maîtres multi-pays, contrôles, réconciliation · certification MOS Excel 2016</span><span class="en">Multi-country master files, checks, reconciliation · MOS Excel 2016 certified</span></span></li>
+          <li><b>Power BI · DAX</b><span><span class="fr">Rapport à 9 tables, mesures, arbre de décomposition</span><span class="en">9-table report, measures, decomposition tree</span></span></li>
+          <li><b>SQL</b><span>MySQL · PostgreSQL</span></li>
+          <li><b><span class="fr">Pilotage des opérations</span><span class="en">Operations management</span></b><span><span class="fr">Multi-sites, multi-pays, formation d'équipes d'analystes</span><span class="en">Multi-site, multi-country, training analyst teams</span></span></li>
+          <li><b><span class="fr">Administration mail</span><span class="en">Mail administration</span></b><span>cPanel · <span class="fr">79 comptes, 9 pays</span><span class="en">79 accounts, 9 countries</span></span></li>
+        </ul>
+      </div>
+      <div class="learning">
+        <h3><span class="fr">En apprentissage</span><span class="en">Learning</span></h3>
+        <ul class="sk">
+          <li><div><b>Python · pandas</b><div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div><span><span class="fr">Nettoyage et contrôle de données. Prochaine étape : un premier pipeline public sur GitHub.</span><span class="en">Data cleaning and checks. Next step: a first public pipeline on GitHub.</span></span></li>
+          <li><div><b>SPSS</b><div class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div></div><span><span class="fr">Statistiques descriptives et tests.</span><span class="en">Descriptive statistics and tests.</span></span></li>
+          <li><div><b><span class="fr">Objectif</span><span class="en">Goal</span></b></div><span><span class="fr">Data Engineering : pipelines, automatisation, entrepôts de données.</span><span class="en">Data Engineering: pipelines, automation, data warehouses.</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PARCOURS ================= -->
+<section class="block" id="parcours">
+  <div class="wrap">
+    <div class="sh"><span class="n">06</span><h2><span class="fr">Parcours</span><span class="en">Experience</span></h2></div>
+    <div class="indent">
+      <div class="cv">
+        <article class="role">
+          <div class="when">Sept. 2024 — <span class="fr">aujourd'hui</span><span class="en">present</span><small>Conakry, <span class="fr">Guinée</span><span class="en">Guinea</span></small></div>
+          <div>
+            <h3><span class="fr">Support Data Analyst, puis Chef de projet Télécom</span><span class="en">Support Data Analyst, then Telecom Project Lead</span></h3>
+            <p class="org">Africa Armor Security Group <span class="fr">(ex-Titan Sécurité Guinée)</span><span class="en">(formerly Titan Sécurité Guinée)</span></p>
+            <span class="promo"><span class="fr">Chef de projet Télécom depuis août 2025</span><span class="en">Telecom Project Lead since Aug 2025</span></span>
+            <ul>
+              <li><span class="fr">Pilotage du suivi carburant des sites télécom des clients : environ −70 % de pertes en Guinée en un an.</span><span class="en">Lead fuel monitoring of client telecom sites: about −70% losses in Guinea in one year.</span></li>
+              <li><span class="fr">Conception et déploiement des outils de suivi standard dans 5 filiales.</span><span class="en">Designed and rolled out standard tracking tools in 5 subsidiaries.</span></li>
+              <li><span class="fr">Formation des analystes carburant et des agents de dépotage ; suivi du recrutement du projet Sierra Leone.</span><span class="en">Trained fuel analysts and delivery agents; managed hiring for the Sierra Leone project.</span></li>
+              <li><span class="fr">Mission en Sierra Leone (juillet 2026) : pertes réduites d'environ 60 % en deux mois.</span><span class="en">Sierra Leone mission (July 2026): losses cut by about 60% in two months.</span></li>
+              <li><span class="fr">Tableaux de bord et projections pour la Direction ; coordination avec le NOC ; administration de la messagerie du groupe.</span><span class="en">Dashboards and forecasts for management; NOC coordination; group email administration.</span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="role">
+          <div class="when"><span class="fr">Avr. 2023 — mars 2024</span><span class="en">Apr 2023 — Mar 2024</span><small>Abidjan</small></div>
+          <div>
+            <h3><span class="fr">Stagiaire Grid</span><span class="en">Grid Intern</span></h3>
+            <p class="org">IHS Towers</p>
+            <ul>
+              <li><span class="fr">Relevé mensuel des index des compteurs et calcul des kWh consommés.</span><span class="en">Monthly meter readings and kWh calculation.</span></li>
+              <li><span class="fr">Estimation de chaque facture d'électricité avant sa réception (catégorie BT / HT, ampérage, prix du kWh).</span><span class="en">Estimated each electricity bill before it arrived (LV / HV category, amperage, kWh price).</span></li>
+              <li><span class="fr">Comparaison avec les factures reçues et réconciliation des écarts avec le fournisseur.</span><span class="en">Compared with received bills and reconciled the gaps with the supplier.</span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="role">
+          <div class="when">2021 — 2022<small>Abidjan</small></div>
+          <div>
+            <h3><span class="fr">Développeur web</span><span class="en">Web developer</span></h3>
+            <p class="org">DIGIFAZ · BSK Event & Consulting</p>
+            <ul>
+              <li><span class="fr">Cahiers des charges, sites WordPress et applications web (PHP / Laravel).</span><span class="en">Specifications, WordPress sites and web applications (PHP / Laravel).</span></li>
+              <li><span class="fr">Réalisations : Digifaz.com, Epiceriz.com (e-commerce avec gestion de stock), Inscript (application web).</span><span class="en">Work: Digifaz.com, Epiceriz.com (e-commerce with inventory), Inscript (web app).</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="edu">
+        <div><span class="mono">2025</span><b><span class="fr">Visualisation de données Power BI</span><span class="en">Data visualisation with Power BI</span></b><span>Groupe CFIG · Conakry</span></div>
+        <div><span class="mono">2025</span><b><span class="fr">Data visualisation et nettoyage de données</span><span class="en">Data visualisation and data cleaning</span></b><span>Coursera · OpenClassrooms</span></div>
+        <div><span class="mono">2022</span><b><span class="fr">Licence Réseaux et Génie logiciel</span><span class="en">Bachelor's, Networks & Software Engineering</span></b><span>Groupe PIGIER · Abidjan · <span class="fr">mention Très bien à la soutenance</span><span class="en">thesis with highest honours</span></span></div>
+        <div><span class="mono">2022</span><b>AWS re/Start · Cloud Computing</b><span>Abidjan</span></div>
+        <div><span class="mono">2021</span><b><span class="fr">BTS Informatique, développement d'applications</span><span class="en">BTS in Computing, application development</span></b><span>Groupe PIGIER · Abidjan</span></div>
+        <div><span class="mono">2020</span><b>Microsoft Office Specialist · Excel 2016</b><span>Microsoft</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sh"><span class="n">07</span><h2 class="mono" style="font-size:13px;letter-spacing:.06em;color:var(--ink-2)">Contact</h2></div>
+    <div class="indent">
+      <p class="big"><span class="fr">Échangeons<em>.</em></span><span class="en">Let's talk<em>.</em></span></p>
+      <p><span class="fr">Une question sur une étude de cas, une méthode ou un sujet data ? Je réponds en français et en anglais, depuis Conakry (UTC+0).</span><span class="en">A question about a case study, a method or a data topic? I reply in French and English, from Conakry (UTC+0).</span></p>
+      <div class="chan">
+        <div><span class="mono">Email</span><a class="v" id="mail" href="mailto:kouameachija7@gmail.com">kouameachija7@gmail.com</a><button type="button" id="copy-mail"><span class="fr">Copier</span><span class="en">Copy</span></button></div>
+        <div><span class="mono">LinkedIn</span><a class="v" href="https://www.linkedin.com/in/achija-kouame/" target="_blank" rel="noopener">in/achija-kouame</a><span class="mono arrow" aria-hidden="true">↗</span></div>
+        <div><span class="mono">GitHub</span><a class="v" href="https://github.com/achijaKouame" target="_blank" rel="noopener">achijaKouame</a><span class="mono arrow" aria-hidden="true">↗</span></div>
       </div>
     </div>
   </div>
@@ -902,56 +635,37 @@ alertes = df[(df[<span class="s">"score"</span>] &gt; 3.5) &amp; (df[<span class
 </main>
 
 <footer>
-  <div class="wrap">
-    <a class="logo" href="#top"><svg class="logo-mark" viewBox="0 0 144 64" aria-hidden="true"><g clip-path="url(#glc)"><path fill="url(#gl)" fill-rule="evenodd" d="M10 10H30L40 60H31L27.6 43H12.4L9 60H0Z M15.5 20H24.5V31H15.5Z"/><path fill="none" stroke="url(#gl)" stroke-width="9" stroke-linejoin="miter" stroke-miterlimit="10" d="M43.9 0 56.5 60 72 24 87.5 60 100.1 0"/><rect x="107" y="10" width="9" height="50" fill="url(#gl)"/><path fill="none" stroke="url(#gl)" stroke-width="9" d="M111 40 140 3M113 31 146 67"/></g></svg><div><b>Achija Kouassi KOUAME</b><span>Data Analyst</span></div></a>
-    <div class="soc">
-      <a href="https://www.linkedin.com/in/achija-kouame/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
-      <a href="https://github.com/achijaKouame" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-git"/></svg></a>
-      <a href="#contact" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
-    </div>
-    <small><span class="fr">Données clients anonymisées · démo sur données simulées · © 2026</span><span class="en">Client data anonymised · demo on simulated data · © 2026</span></small>
+  <div class="wrap mono">
+    <span>© 2026 Achija Kouassi KOUAME</span>
+    <span><span class="fr">Données clients anonymisées · atelier sur données simulées</span><span class="en">Client data anonymised · workshop on simulated data</span></span>
   </div>
 </footer>
 
 <script>
 (function(){
   var root=document.documentElement;
+  function isFr(){return root.getAttribute("data-lang")==="fr"}
   function setLang(l){
     root.setAttribute("data-lang",l); root.lang=l;
-    document.getElementById("btn-fr").setAttribute("aria-pressed",l==="fr");
-    document.getElementById("btn-en").setAttribute("aria-pressed",l==="en");
+    document.querySelectorAll("[data-set]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.set===l))});
     try{localStorage.setItem("lang",l)}catch(e){}
-    if(window.__render) window.__render();
+    render();
   }
-  var initial="en", h=(location.hash||"").replace("#","");
-  if(h==="fr"||h==="en") initial=h;
-  else { try{var s=localStorage.getItem("lang"); if(s==="fr"||s==="en") initial=s;}catch(e){} }
   document.querySelectorAll("[data-set]").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.set)})});
-  window.addEventListener("hashchange",function(){var x=location.hash.replace("#",""); if(x==="fr"||x==="en") setLang(x)});
-
-  /* active menu link */
-  var links=[].slice.call(document.querySelectorAll(".menu a"));
-  function onScroll(){
-    var y=window.scrollY+120, cur=links[0];
-    links.forEach(function(a){var id=a.getAttribute("href").slice(1); var el=document.getElementById(id); if(el && el.offsetTop<=y) cur=a;});
-    links.forEach(function(a){a.classList.toggle("on",a===cur)});
-  }
-  window.addEventListener("scroll",onScroll,{passive:true});
 
   document.getElementById("copy-mail").addEventListener("click",function(){
     var btn=this, txt=document.getElementById("mail").textContent;
-    function done(){var o=btn.innerHTML; btn.textContent=root.getAttribute("data-lang")==="fr"?"Copié":"Copied"; setTimeout(function(){btn.innerHTML=o},1600)}
-    function fallback(){var r=document.createRange(); r.selectNodeContents(document.getElementById("mail")); var s=getSelection(); s.removeAllRanges(); s.addRange(r)}
-    try{navigator.clipboard.writeText(txt).then(done,fallback)}catch(e){fallback()}
+    function done(){var o=btn.innerHTML; btn.textContent=isFr()?"Copié":"Copied"; setTimeout(function(){btn.innerHTML=o},1600)}
+    try{navigator.clipboard.writeText(txt).then(done,function(){})}catch(e){}
   });
 
-  /* ---------- simulated data ---------- */
-  var seed=20261103; function rnd(){seed=(seed*1664525+1013904223)%4294967296; return seed/4294967296}
+  /* ---------- simulated data (fictional sites) ---------- */
+  var seed=20261204; function rnd(){seed=(seed*1664525+1013904223)%4294967296; return seed/4294967296}
   var ZONES=["Nord","Sud","Est","Ouest","Centre"];
   var MFR=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
   var MEN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   var sites=[];
-  for(var i=0;i<40;i++) sites.push({id:"SITE-"+(101+i),zone:ZONES[i%5],cph:+(2.4+rnd()*2.6).toFixed(2),hours:280+rnd()*420,risk:rnd()<0.22?0.28+rnd()*0.2:rnd()*0.06});
+  for(var i=0;i<40;i++) sites.push({id:"SITE-"+(101+i),zone:ZONES[i%5],cph:2.4+rnd()*2.6,hours:280+rnd()*420,risk:rnd()<0.22?0.28+rnd()*0.2:rnd()*0.06});
   var data=[];
   for(var m=0;m<12;m++){
     var improve=Math.max(0.12,1-m*0.08);
@@ -963,16 +677,16 @@ alertes = df[(df[<span class="s">"score"</span>] &gt; 3.5) &amp; (df[<span class
     }));
   }
   function status(r){ if(r.loss>Math.max(50,0.10*r.theo)) return "alert"; if(r.loss>0.05*r.theo) return "warn"; return "ok"; }
+  var LBL={alert:["Alerte","Alert"],warn:["À surveiller","Watch"],ok:["OK","OK"]};
   var fz=document.getElementById("f-zone"), fm=document.getElementById("f-month");
-  function isFr(){return root.getAttribute("data-lang")==="fr"}
   function fillSelects(){
     var fr=isFr(), zv=fz.value||"all", mv=fm.value||"11";
-    fz.innerHTML='<option value="all">'+(fr?"Toutes les zones":"All zones")+'</option>'+ZONES.map(function(z){return '<option value="'+z+'">'+z+'</option>'}).join("");
+    fz.innerHTML='<option value="all">'+(fr?"Toutes":"All")+'</option>'+ZONES.map(function(z){return '<option value="'+z+'">'+z+'</option>'}).join("");
     fm.innerHTML=(fr?MFR:MEN).map(function(n,i){return '<option value="'+i+'">'+n+' 2026</option>'}).join("");
     fz.value=zv; fm.value=mv;
   }
   function fmt(n){return Math.round(n).toLocaleString(isFr()?"fr-FR":"en-US")}
-  function pct(n){var fr=isFr(); return (n>0?"+":n<0?"−":"")+Math.abs(n).toFixed(1).replace(".",fr?",":".")+(fr?" %":"%")}
+  function pct(n,sign){var fr=isFr(); return (sign&&n>0?"+":n<0?"−":"")+Math.abs(n).toFixed(1).replace(".",fr?",":".")+(fr?" %":"%")}
   function rows(m,z){return data[m].filter(function(r){return z==="all"||r.zone===z})}
   function sumLoss(rs){return rs.reduce(function(a,r){return a+Math.max(0,r.loss)},0)}
 
@@ -982,155 +696,38 @@ alertes = df[(df[<span class="s">"score"</span>] &gt; 3.5) &amp; (df[<span class
     var rs=rows(m,z), loss=sumLoss(rs), theo=rs.reduce(function(a,r){return a+r.theo},0);
     var alerts=rs.filter(function(r){return status(r)==="alert"}).length, first=sumLoss(rows(0,z));
     document.getElementById("k-loss").textContent=fmt(loss)+" L";
-    document.getElementById("k-rate").textContent=pct(100*loss/theo).replace("+","");
+    document.getElementById("k-rate").textContent=pct(100*loss/theo,false);
     document.getElementById("k-alert").textContent=alerts+" / "+rs.length;
-    document.getElementById("k-trend").textContent=m===0?"—":pct(100*(loss-first)/first);
+    document.getElementById("k-trend").textContent=m===0?"—":pct(100*(loss-first)/first,true);
 
-    var names=fr?MFR:MEN, vals=data.map(function(_,i){return sumLoss(rows(i,z))});
-    var W=760,H=250,pl=58,pr=16,pt=18,pb=30,iw=W-pl-pr,ih=H-pt-pb;
-    var max=Math.max.apply(null,vals), step=Math.pow(10,Math.floor(Math.log10(max))), top=Math.ceil(max/step)*step;
-    if(top/step<3){step/=2;top=Math.ceil(max/step)*step}
-    function X(i){return pl+iw*(i+.5)/12} function Y(v){return pt+ih-ih*v/top}
-    var svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+(fr?"Pertes mensuelles simulées":"Simulated monthly losses")+'">';
-    for(var t=0;t<=top+1e-9;t+=step){var y=Y(t); svg+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+y+'" y2="'+y+'" stroke="#1F3070" stroke-width="1"/><text x="'+(pl-10)+'" y="'+(y+4)+'" text-anchor="end">'+fmt(t)+'</text>'}
-    var line=vals.map(function(v,i){return (i?"L":"M")+X(i)+","+Y(v)}).join("");
-    svg+='<path d="'+line+'L'+X(11)+','+(pt+ih)+'L'+X(0)+','+(pt+ih)+'Z" fill="url(#g-area)"/>';
-    svg+='<path d="'+line+'" fill="none" stroke="#29C5F6" stroke-width="2.5" stroke-linejoin="round" style="filter:drop-shadow(0 0 6px #29C5F6aa)"/>';
-    svg+='<line x1="'+X(m)+'" x2="'+X(m)+'" y1="'+pt+'" y2="'+(pt+ih)+'" stroke="#8B5CF6" stroke-width="1.5" stroke-dasharray="4 4"/>';
-    vals.forEach(function(v,i){
-      var sel=i===m;
-      svg+='<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="'+(sel?7:4.5)+'" fill="'+(sel?"#8B5CF6":"#29C5F6")+'" stroke="#0A1436" stroke-width="2"/>';
-      svg+='<rect class="hit" data-i="'+i+'" x="'+(pl+iw*i/12)+'" y="'+pt+'" width="'+(iw/12)+'" height="'+ih+'" fill="transparent" style="cursor:pointer"/>';
-      svg+='<text x="'+X(i)+'" y="'+(H-8)+'" text-anchor="middle"'+(sel?' style="fill:#fff"':'')+'>'+names[i]+'</text>';
-    });
-    svg+='</svg><div class="tip" id="tip" hidden></div>';
-    var box=document.getElementById("chart"); box.innerHTML=svg;
-    var tip=document.getElementById("tip");
-    box.querySelectorAll(".hit").forEach(function(r){
-      r.addEventListener("mouseenter",function(){var i=+r.dataset.i,cb=box.getBoundingClientRect(); tip.textContent=names[i]+" 2026 · "+fmt(vals[i])+" L"; tip.style.left=(X(i)/W*cb.width)+"px"; tip.style.top=(Y(vals[i])/H*cb.height)+"px"; tip.hidden=false});
-      r.addEventListener("mouseleave",function(){tip.hidden=true});
-      r.addEventListener("click",function(){fm.value=r.dataset.i; render()});
-    });
-
-    var lab={alert:fr?"Alerte":"Alert",warn:fr?"À surveiller":"Watch",ok:"OK"};
-    document.getElementById("tbody").innerHTML=rs.slice().sort(function(a,b){return b.loss-a.loss}).slice(0,6).map(function(r){var s=status(r); return '<tr><td class="mono">'+r.id+'</td><td>'+r.zone+'</td><td>'+fmt(r.hrs)+'</td><td>'+fmt(r.theo)+' L</td><td>'+fmt(r.real)+' L</td><td><b>'+fmt(r.loss)+' L</b></td><td><span class="pill '+s+'">'+lab[s]+'</span></td></tr>'}).join("");
-  }
-  /* ---------- tabs ---------- */
-  var tabs=[["tab-loss","panel-loss"],["tab-dep","panel-dep"]];
-  tabs.forEach(function(t){document.getElementById(t[0]).addEventListener("click",function(){
-    tabs.forEach(function(u){var on=u[0]===t[0]; document.getElementById(u[0]).setAttribute("aria-selected",on); document.getElementById(u[1]).hidden=!on;});
-    stopPlay();
-  })});
-
-  /* ---------- delivery run simulation ---------- */
-  var dseed=7712; function drnd(){dseed=(dseed*1664525+1013904223)%4294967296; return dseed/4294967296}
-  var CAPS=[1200,1200,2000,2000,5000];
-  function mkTour(n,flags){
-    var stops=[], t=7*60+30, sumP=0;
-    for(var i=0;i<n;i++){
-      var cap=CAPS[Math.floor(drnd()*CAPS.length)];
-      var reported=Math.round(cap*(0.12+drnd()*0.2));
-      var found=reported-Math.round(drnd()*12);
-      if(flags.before===i) found=reported-(60+Math.round(drnd()*90));
-      var planned=Math.max(200,Math.round(((cap-found)*(0.55+drnd()*0.3))/50)*50);
-      var delivered=planned+Math.round((drnd()-0.6)*8);
-      var after=found+delivered+Math.round((drnd()-0.5)*14);
-      if(flags.after===i) after=found+delivered-Math.round(delivered*(0.05+drnd()*0.04));
-      t+=25+Math.round(drnd()*45);
-      stops.push({id:"SITE-"+(200+Math.floor(drnd()*700)),cap:cap,reported:reported,found:found,planned:planned,delivered:delivered,after:after,time:t});
-      t+=20; sumP+=planned;
-    }
-    var loaded=Math.ceil((sumP+60)/500)*500, totD=stops.reduce(function(a,s){return a+s.delivered},0);
-    var leak=flags.tank||Math.round(drnd()*10);
-    return {loaded:loaded,stops:stops,remaining:loaded-totD-leak};
-  }
-  var tours=[mkTour(5,{after:2}),mkTour(6,{before:1,tank:140}),mkTour(4,{})];
-  var fTour=document.getElementById("f-tour"), step=0, timer=null;
-  function hm(m){return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")}
-  function chk(s){
-    var gb=s.reported-s.found>30, exp=s.found+s.delivered, ga=Math.abs(s.after-exp)>0.02*exp;
-    return {gb:gb,ga:ga,gap:s.after-exp,st:gb&&ga?"alert":gb||ga?"alert":"ok"};
-  }
-  function renderDep(){
-    var fr=isFr(), tv=fTour.value||"0";
-    fTour.innerHTML=tours.map(function(t,i){return '<option value="'+i+'">'+(fr?"Tournée ":"Run ")+String.fromCharCode(65+i)+" · "+t.stops.length+" sites</option>"}).join("");
-    fTour.value=tv;
-    var T=tours[+fTour.value], n=T.stops.length;
-    if(step>n+1) step=n+1;
-    var done=T.stops.slice(0,Math.min(step,n)), deliv=done.reduce(function(a,s){return a+s.delivered},0);
-    var finished=step>n, onboard=finished?T.remaining:T.loaded-deliv;
-    var flags=done.filter(function(s){var c=chk(s);return c.gb||c.ga}).length;
-    var tankGap=T.loaded-T.stops.reduce(function(a,s){return a+s.delivered},0)-T.remaining;
-    if(finished && tankGap>0.01*T.loaded) flags++;
-    document.getElementById("d-load").textContent=fmt(T.loaded)+" L";
-    document.getElementById("d-deliv").textContent=fmt(deliv)+" L";
-    document.getElementById("d-left").textContent=fmt(onboard)+" L";
-    document.getElementById("d-flags").textContent=flags;
-
-    /* route */
-    var W=760,H=220,pl=40,pr=40,y0=70,nodes=n+2,gx=(W-pl-pr)/(nodes-1);
-    var svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+(fr?"Parcours de la citerne":"Tanker route")+'">';
-    svg+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+y0+'" y2="'+y0+'" stroke="#23367A" stroke-width="4" stroke-linecap="round"/>';
-    var px=pl+gx*Math.min(step,nodes-1);
-    svg+='<line x1="'+pl+'" x2="'+px+'" y1="'+y0+'" y2="'+y0+'" stroke="url(#g-main)" stroke-width="4" stroke-linecap="round"/>';
-    /* remaining-volume bars */
-    var vol=T.loaded, bh=64, by=H-40;
-    for(var k=0;k<nodes;k++){
-      var x=pl+gx*k, label, cls="#2A3E86", st="ok";
-      if(k===0){label=fr?"Dépôt":"Depot"}
-      else if(k===nodes-1){label=fr?"Retour":"Return"}
-      else {var s=T.stops[k-1]; label=s.id; if(k<=step){vol-=s.delivered; st=chk(s).st}}
-      if(k===nodes-1 && step>=nodes-1) vol=T.remaining;
-      var reached=k<=step, col=!reached?"#2A3E86":(k===0||k===nodes-1)?"#29C5F6":(st==="ok"?"#22C55E":"#F43F5E");
-      svg+='<circle cx="'+x+'" cy="'+y0+'" r="'+(k===Math.min(step,nodes-1)?11:8)+'" fill="#0A1436" stroke="'+col+'" stroke-width="3"/>';
-      svg+='<text x="'+x+'" y="'+(y0-22)+'" text-anchor="middle"'+(reached?' style="fill:#E2EAFF"':'')+'>'+label+'</text>';
-      if(k>0&&k<nodes-1){var s2=T.stops[k-1]; svg+='<text x="'+x+'" y="'+(y0+30)+'" text-anchor="middle">'+hm(s2.time)+'</text>';}
-      var shown=reached?vol:null;
-      if(shown!==null){var hh=bh*shown/T.loaded; svg+='<rect x="'+(x-12)+'" y="'+(by-hh)+'" width="24" height="'+Math.max(hh,1)+'" rx="4" fill="url(#g-glow)" opacity=".85"/><text x="'+x+'" y="'+(by+16)+'" text-anchor="middle" style="fill:#C9D4F5">'+fmt(shown)+'</text>';}
-      else svg+='<rect x="'+(x-12)+'" y="'+(by-2)+'" width="24" height="2" rx="1" fill="#2A3E86"/>';
-    }
-    /* truck */
-    svg+='<g transform="translate('+(px-16)+' '+(y0-60)+')"><rect x="0" y="6" width="22" height="14" rx="3" fill="#29C5F6"/><path d="M22 10h6l5 5v5H22z" fill="#2563EB"/><circle cx="7" cy="22" r="3.5" fill="#E2EAFF"/><circle cx="26" cy="22" r="3.5" fill="#E2EAFF"/></g>';
-    svg+='<text x="'+(W/2)+'" y="'+(H-4)+'" text-anchor="middle" style="fill:#6F80B8">'+(fr?"Volume en citerne (L)":"Volume in tanker (L)")+'</text></svg>';
-    document.getElementById("route").innerHTML=svg;
-
-    /* balance */
-    var b=document.getElementById("bilan"), totD=T.stops.reduce(function(a,s){return a+s.delivered},0);
-    if(finished){
-      var ok=tankGap<=0.01*T.loaded, p=(100*tankGap/T.loaded).toFixed(1).replace(".",fr?",":".");
-      b.innerHTML=(fr?"Bilan citerne : ":"Tanker balance: ")+'<b>'+fmt(T.loaded)+'</b> − <b>'+fmt(totD)+'</b> − <b>'+fmt(T.remaining)+'</b> = <b>'+fmt(tankGap)+' L</b> ('+p+(fr?" %":"%")+')<span class="res"><span class="pill '+(ok?"ok":"alert")+'">'+(ok?(fr?"Citerne conforme":"Tanker OK"):(fr?"Écart citerne à justifier":"Tanker gap to explain"))+'</span></span>';
-    } else {
-      b.innerHTML=(fr?"Tournée en cours : ":"Run in progress: ")+'<b>'+Math.min(step,n)+' / '+n+'</b> '+(fr?"sites livrés · le bilan citerne s'affiche au retour au dépôt.":"sites delivered · the tanker balance shows on return to depot.");
-    }
-
-    /* table */
-    var lab={ok:fr?"Validé":"Validated",gb:fr?"Écart avant":"Gap before",ga:fr?"Écart après":"Gap after"};
-    document.getElementById("dbody").innerHTML=T.stops.map(function(s,i){
-      var c=chk(s), todo=i>=step, cur=i===step-1;
-      var pill=todo?'<span style="color:#6F80B8">'+(fr?"À venir":"Upcoming")+'</span>':
-        (c.gb?'<span class="pill alert">'+lab.gb+'</span> ':'')+(c.ga?'<span class="pill alert">'+lab.ga+'</span>':'')+(!c.gb&&!c.ga?'<span class="pill ok">'+lab.ok+'</span>':'');
-      var g=Math.round(c.gap);
-      return '<tr class="'+(todo?"todo":"")+(cur?" cur":"")+'"><td class="mono">'+s.id+'</td><td>'+hm(s.time)+'</td><td>'+fmt(s.reported)+' L</td><td>'+fmt(s.found)+' L</td><td>'+fmt(s.planned)+' L</td><td>'+fmt(s.delivered)+' L</td><td>'+fmt(s.after)+' L</td><td>'+(g>0?"+":g<0?"−":"")+fmt(Math.abs(g))+' L</td><td>'+pill+'</td></tr>';
+    var sorted=rs.slice().sort(function(a,b){return b.loss-a.loss});
+    document.getElementById("rows").innerHTML=sorted.map(function(r){
+      var s=status(r);
+      return "<tr><td>"+r.id+"</td><td>"+r.zone+"</td><td>"+fmt(r.hrs)+"</td><td>"+fmt(r.theo)+"</td><td>"+fmt(r.real)+"</td><td>"+fmt(r.loss)+'</td><td><span class="st '+s+'">'+LBL[s][fr?0:1]+"</span></td></tr>";
     }).join("");
-    document.getElementById("dep-play").innerHTML=timer?(fr?"Pause":"Pause"):(step>n?(fr?"Rejouer":"Replay"):(fr?"Lecture":"Play"));
-  }
-  function stopPlay(){if(timer){clearInterval(timer);timer=null;renderDep()}}
-  document.getElementById("dep-next").addEventListener("click",function(){stopPlay(); var n=tours[+fTour.value].stops.length; if(step<n+1){step++;} renderDep()});
-  document.getElementById("dep-prev").addEventListener("click",function(){stopPlay(); if(step>0) step--; renderDep()});
-  document.getElementById("dep-play").addEventListener("click",function(){
-    if(timer){stopPlay();return}
-    var n=tours[+fTour.value].stops.length; if(step>n) step=0;
-    timer=setInterval(function(){ if(step>n){clearInterval(timer);timer=null;renderDep();return} step++; renderDep(); },900);
-    renderDep();
-  });
-  fTour.addEventListener("change",function(){stopPlay(); step=tours[+fTour.value].stops.length+1; renderDep()});
-  step=tours[0].stops.length+1;
 
-  window.__render=function(){render(); renderDep();};
+    var vals=data.map(function(_,i){return sumLoss(rows(i,z))}), names=fr?MFR:MEN;
+    var W=360,H=220,pl=40,pb=22,pt=8,iw=W-pl-6,ih=H-pt-pb, max=Math.max.apply(null,vals);
+    var step=Math.pow(10,Math.floor(Math.log10(max))); var top=Math.ceil(max/step)*step; if(top/step<3){step/=2;top=Math.ceil(max/step)*step}
+    var bw=iw/12;
+    var svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+(fr?"Pertes mensuelles simulées":"Simulated monthly losses")+'">';
+    for(var t=0;t<=top+1e-9;t+=step){var y=pt+ih-ih*t/top; svg+='<line x1="'+pl+'" x2="'+W+'" y1="'+y+'" y2="'+y+'" stroke="#D3CAB8" stroke-width="1"/><text x="'+(pl-6)+'" y="'+(y+3)+'" text-anchor="end">'+fmt(t)+'</text>'}
+    vals.forEach(function(v,i){
+      var h=ih*v/top, x=pl+i*bw+bw*0.18, y=pt+ih-h, w=bw*0.64;
+      svg+='<rect data-i="'+i+'" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+(i===m?"#D9822B":"#14213D")+'" style="cursor:pointer"><title>'+names[i]+" : "+fmt(v)+' L</title></rect>';
+      if(i%2===0||i===m) svg+='<text x="'+(x+w/2)+'" y="'+(H-6)+'" text-anchor="middle"'+(i===m?' style="fill:#A85A14"':'')+'>'+names[i].replace(".","")+'</text>';
+    });
+    svg+='</svg>';
+    var tr=document.getElementById("trend"); tr.innerHTML=svg;
+    tr.querySelectorAll("rect[data-i]").forEach(function(r){r.addEventListener("click",function(){fm.value=r.getAttribute("data-i"); render()})});
+  }
   fz.addEventListener("change",render); fm.addEventListener("change",render);
-  setLang(initial); onScroll();
+
+  var initial="fr";
+  try{var s=localStorage.getItem("lang"); if(s==="fr"||s==="en") initial=s;}catch(e){}
+  var h=(location.hash||"").replace("#",""); if(h==="fr"||h==="en") initial=h;
+  setLang(initial);
 })();
 </script>
-
 </body>
 </html>
