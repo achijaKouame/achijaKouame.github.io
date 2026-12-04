@@ -177,6 +177,21 @@ td:first-child{font-family:var(--mono);font-size:13px}
 .trend p{margin:0 0 14px;color:var(--muted);font-size:13.5px}
 .trend svg{width:100%;height:auto;display:block}
 .trend svg text{font:500 10px var(--mono);fill:var(--muted)}
+.at-h{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;font:400 26px/1.2 var(--serif);margin:0 0 14px}
+.at-h .mono{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--amber-ink)}
+#atelier-2{margin-top:clamp(48px,6vw,72px)}
+.at-intro{max-width:72ch;color:var(--ink-2);margin:0 0 18px}
+.ctl{font:500 14px/1 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--ink);padding:8px 12px;min-width:40px;min-height:36px;cursor:pointer}
+.ctl.play{background:var(--ink);color:var(--paper);min-width:84px}
+.route{overflow-x:auto;border-bottom:1px solid var(--rule);padding:8px 10px 0}
+.route svg{display:block;width:100%;min-width:620px;height:auto}
+.route text{font:500 11px var(--mono);fill:var(--muted)}
+.bilan{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:400 14px/1.5 var(--mono);color:var(--ink-2);padding:12px 18px;border-bottom:1px solid var(--rule);background:var(--paper-2)}
+.bilan b{font-weight:500;color:var(--ink)}
+.bilan .res{margin-left:auto}
+.tbl-wrap.dep{border-right:0;max-height:none}
+.dep tr.todo td{opacity:.4}
+.dep tr.cur td{background:color-mix(in srgb,var(--amber) 12%,transparent)}
 .at-foot{padding:12px 18px;border-top:1px solid var(--ink);color:var(--ink-2);font-size:13.5px;background:var(--paper-2)}
 .code{margin-top:28px;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2fr);gap:clamp(24px,4vw,56px);align-items:start}
 .code h3{font:400 26px/1.2 var(--serif);margin:0 0 10px}
@@ -457,8 +472,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="block" id="atelier">
   <div class="wrap">
     <div class="sh"><span class="n">03</span><h2><span class="fr">Atelier</span><span class="en">Workshop</span></h2>
-      <p><span class="fr">Une version réduite de l'outil que j'utilise au quotidien : le suivi des pertes site par site. Changez de zone ou de mois. Les données sont simulées et les sites fictifs.</span><span class="en">A small version of the tool I use every day: loss tracking site by site. Change the zone or the month. The data is simulated and the sites are fictional.</span></p>
+      <p><span class="fr">Deux versions réduites des outils que j'utilise au quotidien : le suivi des pertes site par site, et le suivi d'une tournée de dépotage, de la citerne jusqu'à chaque site. Les données sont simulées et les sites fictifs.</span><span class="en">Two small versions of the tools I use every day: loss tracking site by site, and tracking a fuel delivery run, from the tanker to each site. The data is simulated and the sites are fictional.</span></p>
     </div>
+    <h3 class="at-h"><span class="mono">Atelier 1</span> <span class="fr">Suivi des pertes site par site</span><span class="en">Loss tracking site by site</span></h3>
     <div class="atelier">
       <div class="at-bar">
         <span class="mono"><span class="fr">Suivi des pertes carburant</span><span class="en">Fuel loss tracking</span></span>
@@ -516,6 +532,35 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
        <span class="k">END</span> <span class="k">AS</span> statut
 <span class="k">FROM</span> bilan
 <span class="k">ORDER BY</span> perte_l <span class="k">DESC</span>;</code></pre>
+    </div>
+
+    <h3 class="at-h" id="atelier-2"><span class="mono">Atelier 2</span> <span class="fr">Suivi d'une tournée de dépotage</span><span class="en">Tracking a fuel delivery run</span></h3>
+    <p class="at-intro"><span class="fr">La citerne part du dépôt, livre plusieurs sites puis revient. À chaque arrêt, on compare le niveau remonté par l'analyste, le niveau trouvé par le dépoteur et le niveau après livraison. Au retour, on fait le bilan de la citerne. Lancez la lecture ou avancez arrêt par arrêt.</span><span class="en">The tanker leaves the depot, delivers several sites and comes back. At each stop we compare the level reported by the analyst, the level found by the delivery team and the level after delivery. Back at the depot, we balance the tanker. Press play or step through stop by stop.</span></p>
+    <div class="atelier">
+      <div class="at-bar">
+        <span class="mono"><span class="fr">Tournée de dépotage</span><span class="en">Delivery run</span></span>
+        <div class="ctrl">
+          <label><span class="fr">Tournée</span><span class="en">Run</span> <select id="f-tour" aria-label="Tournée / Run"></select></label>
+          <button type="button" class="ctl" id="dep-prev" aria-label="Arrêt précédent / Previous stop">‹</button>
+          <button type="button" class="ctl play" id="dep-play">Lecture</button>
+          <button type="button" class="ctl" id="dep-next" aria-label="Arrêt suivant / Next stop">›</button>
+        </div>
+      </div>
+      <div class="kpis">
+        <div><span class="fr">Chargé au dépôt</span><span class="en">Loaded at depot</span><b class="num" id="d-load">–</b></div>
+        <div><span class="fr">Livré sur sites</span><span class="en">Delivered to sites</span><b class="num" id="d-deliv">–</b></div>
+        <div><span class="fr">Reste en citerne</span><span class="en">Left in tanker</span><b class="num" id="d-left">–</b></div>
+        <div><span class="fr">Écarts détectés</span><span class="en">Gaps found</span><b class="num" id="d-flags">–</b></div>
+      </div>
+      <div class="route" id="route"></div>
+      <div class="bilan" id="bilan"></div>
+      <div class="tbl-wrap dep">
+        <table>
+          <thead><tr><th>Site</th><th><span class="fr">Heure</span><span class="en">Time</span></th><th><span class="fr">Niv. remonté</span><span class="en">Reported</span></th><th><span class="fr">Niv. trouvé</span><span class="en">Found</span></th><th><span class="fr">Prévu</span><span class="en">Planned</span></th><th><span class="fr">Livré</span><span class="en">Delivered</span></th><th><span class="fr">Niv. après</span><span class="en">After</span></th><th><span class="fr">Écart après</span><span class="en">Gap after</span></th><th><span class="fr">Statut</span><span class="en">Status</span></th></tr></thead>
+          <tbody id="dbody"></tbody>
+        </table>
+      </div>
+      <div class="at-foot"><span class="fr">Contrôles : « écart avant » si le niveau trouvé par le dépoteur est inférieur de plus de 30 L au niveau remonté ; « écart après » si le niveau après livraison s'écarte de plus de 2 % de (niveau trouvé + quantité livrée). Bilan citerne : chargé − livré − reste.</span><span class="en">Checks: “gap before” if the level found by the delivery team is more than 30 L below the reported level; “gap after” if the level after delivery differs by more than 2% from (level found + quantity delivered). Tanker balance: loaded − delivered − remaining.</span></div>
     </div>
   </div>
 </section>
@@ -670,7 +715,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     root.setAttribute("data-lang",l); root.lang=l;
     document.querySelectorAll("[data-set]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.set===l))});
     try{localStorage.setItem("lang",l)}catch(e){}
-    render();
+    render(); renderDep();
   }
   document.querySelectorAll("[data-set]").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.set)})});
 
@@ -743,6 +788,92 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     tr.querySelectorAll("rect[data-i]").forEach(function(r){r.addEventListener("click",function(){fm.value=r.getAttribute("data-i"); render()})});
   }
   fz.addEventListener("change",render); fm.addEventListener("change",render);
+
+  /* ---------- delivery run simulation (fictional sites) ---------- */
+  var dseed=7712; function drnd(){dseed=(dseed*1664525+1013904223)%4294967296; return dseed/4294967296}
+  var CAPS=[1200,1200,2000,2000,5000];
+  function mkTour(n,flags){
+    var stops=[], t=7*60+30, sumP=0;
+    for(var i=0;i<n;i++){
+      var cap=CAPS[Math.floor(drnd()*CAPS.length)];
+      var reported=Math.round(cap*(0.12+drnd()*0.2));
+      var found=reported-Math.round(drnd()*12);
+      if(flags.before===i) found=reported-(60+Math.round(drnd()*90));
+      var planned=Math.max(200,Math.round(((cap-found)*(0.55+drnd()*0.3))/50)*50);
+      var delivered=planned+Math.round((drnd()-0.6)*8);
+      var after=found+delivered+Math.round((drnd()-0.5)*14);
+      if(flags.after===i) after=found+delivered-Math.round(delivered*(0.05+drnd()*0.04));
+      t+=25+Math.round(drnd()*45);
+      stops.push({id:"SITE-"+(200+Math.floor(drnd()*700)),reported:reported,found:found,planned:planned,delivered:delivered,after:after,time:t});
+      t+=20; sumP+=planned;
+    }
+    var loaded=Math.ceil((sumP+60)/500)*500, totD=stops.reduce(function(a,s){return a+s.delivered},0);
+    var leak=flags.tank||Math.round(drnd()*10);
+    return {loaded:loaded,stops:stops,remaining:loaded-totD-leak};
+  }
+  var tours=[mkTour(5,{after:2}),mkTour(6,{before:1,tank:140}),mkTour(4,{})];
+  var fTour=document.getElementById("f-tour"), step=tours[0].stops.length+1, timer=null;
+  function hm(m){return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")}
+  function chk(s){var gb=s.reported-s.found>30, exp=s.found+s.delivered, ga=Math.abs(s.after-exp)>0.02*exp; return {gb:gb,ga:ga,gap:s.after-exp}}
+  function renderDep(){
+    var fr=isFr(), tv=fTour.value||"0";
+    fTour.innerHTML=tours.map(function(t,i){return '<option value="'+i+'">'+(fr?"Tournée ":"Run ")+String.fromCharCode(65+i)+" · "+t.stops.length+" sites</option>"}).join("");
+    fTour.value=tv;
+    var T=tours[+fTour.value], n=T.stops.length; if(step>n+1) step=n+1;
+    var done=T.stops.slice(0,Math.min(step,n)), deliv=done.reduce(function(a,s){return a+s.delivered},0);
+    var finished=step>n, onboard=finished?T.remaining:T.loaded-deliv;
+    var flags=done.filter(function(s){var c=chk(s);return c.gb||c.ga}).length;
+    var totD=T.stops.reduce(function(a,s){return a+s.delivered},0), tankGap=T.loaded-totD-T.remaining;
+    if(finished && tankGap>0.01*T.loaded) flags++;
+    document.getElementById("d-load").textContent=fmt(T.loaded)+" L";
+    document.getElementById("d-deliv").textContent=fmt(deliv)+" L";
+    document.getElementById("d-left").textContent=fmt(onboard)+" L";
+    document.getElementById("d-flags").textContent=flags;
+    var W=760,H=220,pl=40,pr=40,y0=70,nodes=n+2,gx=(W-pl-pr)/(nodes-1), cur=Math.min(step,nodes-1), px=pl+gx*cur;
+    var svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+(fr?"Parcours de la citerne":"Tanker route")+'">';
+    svg+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+y0+'" y2="'+y0+'" style="stroke:var(--rule)" stroke-width="3"/>';
+    svg+='<line x1="'+pl+'" x2="'+px+'" y1="'+y0+'" y2="'+y0+'" style="stroke:var(--ink)" stroke-width="3"/>';
+    var vol=T.loaded, bh=64, by=H-40;
+    for(var k=0;k<nodes;k++){
+      var x=pl+gx*k, label, st="ok";
+      if(k===0) label=fr?"Dépôt":"Depot"; else if(k===nodes-1) label=fr?"Retour":"Return";
+      else {var s1=T.stops[k-1]; label=s1.id; if(k<=step){vol-=s1.delivered; var c1=chk(s1); st=(c1.gb||c1.ga)?"alert":"ok"}}
+      if(k===nodes-1 && step>=nodes-1) vol=T.remaining;
+      var reached=k<=step, col=!reached?"var(--rule)":(k===0||k===nodes-1)?"var(--ink)":(st==="ok"?"var(--ok)":"var(--alert)");
+      svg+='<circle cx="'+x+'" cy="'+y0+'" r="'+(k===cur?10:7)+'" style="fill:var(--card);stroke:'+col+'" stroke-width="3"/>';
+      svg+='<text x="'+x+'" y="'+(y0-20)+'" text-anchor="middle"'+(reached?' style="fill:var(--ink)"':'')+'>'+label+'</text>';
+      if(k>0&&k<nodes-1) svg+='<text x="'+x+'" y="'+(y0+28)+'" text-anchor="middle">'+hm(T.stops[k-1].time)+'</text>';
+      if(reached){var hh=bh*vol/T.loaded; svg+='<rect x="'+(x-11)+'" y="'+(by-hh)+'" width="22" height="'+Math.max(hh,1)+'" style="fill:var(--ink)"/><text x="'+x+'" y="'+(by+16)+'" text-anchor="middle" style="fill:var(--ink-2)">'+fmt(vol)+'</text>';}
+      else svg+='<rect x="'+(x-11)+'" y="'+(by-2)+'" width="22" height="2" style="fill:var(--rule)"/>';
+    }
+    svg+='<g transform="translate('+(px-16)+' '+(y0-62)+')"><rect x="0" y="6" width="22" height="14" style="fill:var(--amber)"/><path d="M22 10h6l5 5v5H22z" style="fill:var(--amber-ink)"/><circle cx="7" cy="22" r="3.5" style="fill:var(--ink)"/><circle cx="26" cy="22" r="3.5" style="fill:var(--ink)"/></g>';
+    svg+='<text x="'+(W/2)+'" y="'+(H-4)+'" text-anchor="middle">'+(fr?"Volume en citerne (L)":"Volume in tanker (L)")+'</text></svg>';
+    document.getElementById("route").innerHTML=svg;
+    var b=document.getElementById("bilan");
+    if(finished){
+      var ok=tankGap<=0.01*T.loaded, p=(100*tankGap/T.loaded).toFixed(1).replace(".",fr?",":".");
+      b.innerHTML=(fr?"Bilan citerne : ":"Tanker balance: ")+'<b>'+fmt(T.loaded)+'</b> − <b>'+fmt(totD)+'</b> − <b>'+fmt(T.remaining)+'</b> = <b>'+fmt(tankGap)+' L</b> ('+p+(fr?" %":"%")+')<span class="res"><span class="st '+(ok?"ok":"alert")+'">'+(ok?(fr?"Citerne conforme":"Tanker OK"):(fr?"Écart citerne à justifier":"Tanker gap to explain"))+'</span></span>';
+    } else {
+      b.innerHTML=(fr?"Tournée en cours : ":"Run in progress: ")+'<b>'+Math.min(step,n)+' / '+n+'</b> '+(fr?"sites livrés. Le bilan citerne s'affiche au retour au dépôt.":"sites delivered. The tanker balance shows on return to depot.");
+    }
+    var lab={ok:fr?"Validé":"Validated",gb:fr?"Écart avant":"Gap before",ga:fr?"Écart après":"Gap after"};
+    document.getElementById("dbody").innerHTML=T.stops.map(function(s,i){
+      var c=chk(s), todo=i>=step, isCur=i===step-1, g=Math.round(c.gap);
+      var pill=todo?'<span style="color:var(--muted)">'+(fr?"À venir":"Upcoming")+'</span>':(c.gb?'<span class="st alert">'+lab.gb+'</span> ':'')+(c.ga?'<span class="st alert">'+lab.ga+'</span>':'')+(!c.gb&&!c.ga?'<span class="st ok">'+lab.ok+'</span>':'');
+      return '<tr class="'+(todo?"todo":"")+(isCur?" cur":"")+'"><td>'+s.id+'</td><td>'+hm(s.time)+'</td><td>'+fmt(s.reported)+'</td><td>'+fmt(s.found)+'</td><td>'+fmt(s.planned)+'</td><td>'+fmt(s.delivered)+'</td><td>'+fmt(s.after)+'</td><td>'+(g>0?"+":g<0?"−":"")+fmt(Math.abs(g))+'</td><td>'+pill+'</td></tr>';
+    }).join("");
+    document.getElementById("dep-play").textContent=timer?"Pause":(step>n?(fr?"Rejouer":"Replay"):(fr?"Lecture":"Play"));
+  }
+  function stopPlay(){if(timer){clearInterval(timer);timer=null;renderDep()}}
+  document.getElementById("dep-next").addEventListener("click",function(){stopPlay(); if(step<tours[+fTour.value].stops.length+1) step++; renderDep()});
+  document.getElementById("dep-prev").addEventListener("click",function(){stopPlay(); if(step>0) step--; renderDep()});
+  document.getElementById("dep-play").addEventListener("click",function(){
+    if(timer){stopPlay();return}
+    var n=tours[+fTour.value].stops.length; if(step>n) step=0;
+    timer=setInterval(function(){ if(step>n){clearInterval(timer);timer=null;renderDep();return} step++; renderDep(); },900);
+    renderDep();
+  });
+  fTour.addEventListener("change",function(){stopPlay(); step=tours[+fTour.value].stops.length+1; renderDep()});
 
   var initial="fr";
   try{var s=localStorage.getItem("lang"); if(s==="fr"||s==="en") initial=s;}catch(e){}
