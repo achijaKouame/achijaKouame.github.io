@@ -68,10 +68,12 @@ h1 em{font-style:italic;background:linear-gradient(transparent 68%,var(--amber-s
 .link:hover{color:var(--amber-ink);border-color:var(--amber-ink)}
 .arrow{font-family:var(--sans)}
 
-.portrait{margin:0;justify-self:end;width:100%;max-width:360px}
-.portrait .frame{position:relative;border:1px solid var(--ink);padding:10px;background:var(--card)}
-.portrait img{aspect-ratio:4/5;object-fit:cover;width:100%;height:auto;filter:saturate(.92) contrast(1.02)}
-.portrait figcaption{display:flex;justify-content:space-between;gap:12px;color:var(--muted);padding-top:10px}
+.portrait{margin:0;justify-self:end;width:100%;max-width:340px}
+.portrait .idrow{display:grid;grid-template-columns:140px 1fr;gap:20px;align-items:end}
+.portrait .frame{position:relative;border:1px solid var(--ink);padding:6px;background:var(--card)}
+.portrait img{aspect-ratio:35/45;object-fit:cover;width:100%;height:auto;filter:saturate(.92) contrast(1.02)}
+.portrait figcaption{display:flex;flex-direction:column;gap:4px;color:var(--muted);padding-bottom:4px;line-height:1.5}
+.portrait figcaption b{font:400 22px/1.15 var(--serif);color:var(--ink);text-transform:none;letter-spacing:0;margin-bottom:6px}
 .idcard{margin-top:18px;border-top:1px solid var(--ink)}
 .idcard div{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px}
 .idcard dt{color:var(--muted);margin:0}
@@ -249,6 +251,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media (max-width:820px){
   .hero .grid,.about,.case,.thot,.skills,.code{grid-template-columns:1fr}
   .portrait{max-width:420px;justify-self:start}
+  .portrait .idrow{grid-template-columns:120px 1fr}
   .ledger{grid-template-columns:1fr 1fr}
   .ledger div{padding:18px 16px}
   .ledger div:nth-child(3){border-left:0;padding-left:0}
@@ -327,8 +330,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         </div>
       </div>
       <figure class="portrait">
-        <div class="frame"><img src="assets/achija-kouame.jpg" width="640" height="800" alt="Portrait d'Achija Kouassi KOUAME en costume bleu marine"></div>
-        <figcaption class="mono"><span>A. K. KOUAME</span><span>Conakry, 2026</span></figcaption>
+        <div class="idrow">
+          <div class="frame"><img src="assets/achija-kouame.jpg" width="350" height="450" alt="Portrait d'Achija Kouassi KOUAME en costume bleu marine"></div>
+          <figcaption class="mono"><b>Achija Kouassi KOUAME</b><span>Conakry · 2026</span><span><span class="fr">Data Analyst opérationnel</span><span class="en">Operational Data Analyst</span></span></figcaption>
+        </div>
         <dl class="idcard">
           <div><dt><span class="fr">Poste</span><span class="en">Role</span></dt><dd><span class="fr">Chef de projet Télécom · Support Data Analyst</span><span class="en">Telecom Project Lead · Support Data Analyst</span></dd></div>
           <div><dt><span class="fr">Outils</span><span class="en">Tools</span></dt><dd>Excel · Power BI · SQL</dd></div>
