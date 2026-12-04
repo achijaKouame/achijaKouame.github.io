@@ -191,6 +191,19 @@ pre .c{color:#9AA3B5} pre .k{color:#F0B979} pre .s{color:#B8D8BE}
 .thot ul{padding:0;margin:0;border-top:1px solid var(--ink)}
 .thot li{list-style:none;padding:12px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:28px 1fr;gap:8px}
 .thot li::before{content:"—";color:var(--amber-ink)}
+.cv-pick{display:inline-flex;gap:12px;align-items:baseline;flex-wrap:wrap;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.cv-v a{color:inherit}
+.shots{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:16px;margin-top:clamp(32px,4vw,48px)}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border:1px solid var(--ink);background:#05070c}
+.shots .tall img{aspect-ratio:1600/900;height:auto}
+.shots .phone img{aspect-ratio:auto;height:100%;max-height:none;object-fit:cover;object-position:top}
+.shots .phone{display:flex;flex-direction:column}
+.shots .phone img{flex:1;min-height:0}
+.shots .pair{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.shots .pair img{aspect-ratio:4/3;object-fit:cover;object-position:top}
+.shots figcaption{font:400 14px/1.45 var(--sans);color:var(--muted);margin-top:8px}
+.shots figcaption b{color:var(--ink);font-weight:500}
 .honest{margin-top:20px;background:var(--paper-2);padding:16px 18px;font-size:15px;color:var(--ink-2);border-left:3px solid var(--amber)}
 
 /* skills */
@@ -250,6 +263,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 }
 @media (max-width:820px){
   .hero .grid,.about,.case,.thot,.skills,.code{grid-template-columns:1fr}
+  .shots,.shots .pair{grid-template-columns:1fr}
+  .shots .phone{max-width:300px}
+  .shots .phone img{height:auto;aspect-ratio:600/1298}
   .portrait{max-width:420px;justify-self:start}
   .portrait .idrow{grid-template-columns:120px 1fr}
   .ledger{grid-template-columns:1fr 1fr}
@@ -327,7 +343,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <div class="actions">
           <a class="btn" href="#cas"><span class="fr">Lire les études de cas</span><span class="en">Read the case studies</span> <span class="arrow">→</span></a>
           <a class="link" href="#contact"><span class="fr">Me contacter</span><span class="en">Get in touch</span></a>
-          <a class="link" href="assets/CV-Achija-Kouassi-KOUAME.pdf" download><span class="fr">Télécharger le CV (PDF)</span><span class="en">Download CV (PDF, French)</span></a>
+          <span class="cv-pick"><span class="fr">CV en PDF :</span><span class="en">CV (PDF):</span> <a class="link" href="assets/CV-Achija-Kouassi-KOUAME-FR.pdf" download>Français</a> <a class="link" href="assets/CV-Achija-Kouassi-KOUAME-EN.pdf" download>English</a></span>
         </div>
       </div>
       <figure class="portrait">
@@ -532,6 +548,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <p class="honest"><span class="fr">Je l'ai construit avec l'aide d'outils d'IA pour le code, en m'appuyant sur mes bases en développement web et en bases de données. Ce projet m'a appris à concevoir un produit de bout en bout ; il ne fait pas de moi un développeur logiciel.</span><span class="en">I built it with AI coding tools, on top of my background in web development and databases. It taught me to design a product end to end; it does not make me a software developer.</span></p>
       </div>
     </div>
+    <div class="shots indent">
+      <figure class="tall"><img src="assets/thot/thot-bureau.jpg" width="1600" height="900" loading="lazy" alt="THOT sur ordinateur : l'assistant propose des actions à confirmer et répond dans la conversation"><figcaption><b><span class="fr">Bureau.</span><span class="en">Desktop.</span></b> <span class="fr">L'assistant propose les actions à gauche et n'exécute rien sans un clic de confirmation.</span><span class="en">The assistant lists proposed actions on the left and runs nothing without a confirming click.</span></figcaption></figure>
+      <figure class="phone"><img src="assets/thot/thot-mobile.jpg" width="600" height="1298" loading="lazy" alt="THOT sur mobile : briefing du jour"><figcaption><b>Mobile.</b> <span class="fr">Le briefing du jour.</span><span class="en">The daily briefing.</span></figcaption></figure>
+      <div class="pair">
+        <figure><img src="assets/thot/thot-taches.jpg" width="1100" height="888" loading="lazy" alt="Liste des tâches classées par échéance et urgence"><figcaption><b><span class="fr">Tâches.</span><span class="en">Tasks.</span></b> <span class="fr">Classées par échéance, avec niveau d'urgence et relances.</span><span class="en">Sorted by due date, with urgency levels and follow-up reminders.</span></figcaption></figure>
+        <figure><img src="assets/thot/thot-tableau-de-bord.jpg" width="1100" height="919" loading="lazy" alt="Tableau de bord de la machine : mémoire, processeur, disques, programmes"><figcaption><b><span class="fr">Tableau de bord.</span><span class="en">Dashboard.</span></b> <span class="fr">État du PC en temps réel et actions limitées à une liste autorisée.</span><span class="en">Live PC status, with actions limited to an allow-list.</span></figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -602,7 +626,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           <div class="when">2021 — 2022<small>Abidjan</small></div>
           <div>
             <h3><span class="fr">Développeur web</span><span class="en">Web developer</span></h3>
-            <p class="org">DIGIFAZ · BSK Event & Consulting</p>
+            <p class="org">DIGIFAZ · BKS Event & Consulting</p>
             <ul>
               <li><span class="fr">Cahiers des charges, sites WordPress et applications web (PHP / Laravel).</span><span class="en">Specifications, WordPress sites and web applications (PHP / Laravel).</span></li>
               <li><span class="fr">Réalisations : Digifaz.com, Epiceriz.com (e-commerce avec gestion de stock), Inscript (application web).</span><span class="en">Work: Digifaz.com, Epiceriz.com (e-commerce with inventory), Inscript (web app).</span></li>
@@ -634,7 +658,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <div><span class="mono">Email</span><a class="v" id="mail" href="mailto:kouameachija7@gmail.com">kouameachija7@gmail.com</a><button type="button" id="copy-mail"><span class="fr">Copier</span><span class="en">Copy</span></button></div>
         <div><span class="mono">LinkedIn</span><a class="v" href="https://www.linkedin.com/in/achija-kouame/" target="_blank" rel="noopener">in/achija-kouame</a><span class="mono arrow" aria-hidden="true">↗</span></div>
         <div><span class="mono">GitHub</span><a class="v" href="https://github.com/achijaKouame" target="_blank" rel="noopener">achijaKouame</a><span class="mono arrow" aria-hidden="true">↗</span></div>
-        <div><span class="mono">CV</span><a class="v" href="assets/CV-Achija-Kouassi-KOUAME.pdf" download><span class="fr">Télécharger (PDF)</span><span class="en">Download (PDF, French)</span></a><span class="mono arrow" aria-hidden="true">↓</span></div>
+        <div><span class="mono">CV</span><span class="v cv-v"><a href="assets/CV-Achija-Kouassi-KOUAME-FR.pdf" download>Français</a> <span aria-hidden="true">·</span> <a href="assets/CV-Achija-Kouassi-KOUAME-EN.pdf" download>English</a></span><span class="mono arrow" aria-hidden="true">↓</span></div>
       </div>
     </div>
   </div>
